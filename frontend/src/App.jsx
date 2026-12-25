@@ -9,7 +9,8 @@ import useCompanySearch from "./hooks/useCompanySearch.js";
 
 const EMPTY = {
   name: "", company_number: "", state: "", status: [],
-  min_capital: 0, max_capital: 1e8, sort_by: "relevance", order: "asc", page: 1,
+  min_capital: 0, max_capital: 1e8, incorporated_from: "", incorporated_to: "",
+  sort_by: "relevance", order: "asc", page: 1,
 };
 
 export default function App() {

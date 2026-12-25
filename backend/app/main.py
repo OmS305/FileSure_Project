@@ -1,4 +1,5 @@
 import os
+from datetime import date
 from pathlib import Path
 from typing import Literal
 
@@ -32,7 +33,9 @@ def companies(
     status: list[str] = Query([]),
     min_capital: int = Query(0, ge=0, le=MAX_CAPITAL),
     max_capital: int = Query(MAX_CAPITAL, ge=0, le=MAX_CAPITAL),
-    sort_by: Literal["relevance", "name", "capital"] = "relevance",
+    incorporated_from: date | None = None,
+    incorporated_to: date | None = None,
+    sort_by: Literal["relevance", "name", "capital", "incorporated"] = "relevance",
     order: Literal["asc", "desc"] = "asc",
     page: int = Query(1, ge=1),
     limit: int = Query(20, ge=1, le=50),
@@ -43,5 +46,10 @@ def companies(
         raise HTTPException(422, "Unknown status")
     if min_capital > max_capital:
         raise HTTPException(422, "Minimum capital is above maximum")
+    if incorporated_from and incorporated_to and incorporated_from > incorporated_to:
+        raise HTTPException(422, "Incorporation start date is after end date")
     return search(COMPANIES, name, company_number, state, status,
-                  min_capital, max_capital, sort_by, order, page, limit)
+                  min_capital, max_capital,
+                  incorporated_from.isoformat() if incorporated_from else "",
+                  incorporated_to.isoformat() if incorporated_to else "",
+                  sort_by, order, page, limit)

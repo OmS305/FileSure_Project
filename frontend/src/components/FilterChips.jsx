@@ -8,6 +8,8 @@ export default function FilterChips({ filters: f, update }) {
     ...f.status.map((s) => [s, { status: f.status.filter((x) => x !== s) }]),
     f.min_capital > 0 && [`From ${formatCapital(f.min_capital)}`, { min_capital: 0 }],
     f.max_capital < 1e8 && [`Up to ${formatCapital(f.max_capital)}`, { max_capital: 1e8 }],
+    f.incorporated_from && [`Incorporated from ${f.incorporated_from}`, { incorporated_from: "" }],
+    f.incorporated_to && [`Incorporated through ${f.incorporated_to}`, { incorporated_to: "" }],
   ].filter(Boolean);
 
   return (

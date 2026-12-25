@@ -4,6 +4,8 @@ const OPTIONS = [
   ["name:desc", "Name Z to A"],
   ["capital:asc", "Capital, low to high"],
   ["capital:desc", "Capital, high to low"],
+  ["incorporated:desc", "Date incorporated, newest to oldest"],
+  ["incorporated:asc", "Date incorporated, oldest to newest"],
 ];
 
 export default function SortSelect({ filters, update }) {

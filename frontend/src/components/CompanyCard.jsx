@@ -39,6 +39,7 @@ export default function CompanyCard({ company: c }) {
           <Detail label="Current name" value={c.name} wide />
           <Detail label="Previous name" value={c.old_name || "None recorded"} wide />
           <Detail label="Company number" value={c.company_number} />
+          <Detail label="Date incorporated" value={c.incorporated} />
           <Detail label="State" value={c.state} />
           <Detail label="Status" value={c.status} />
           <Detail label="Paid-up capital"

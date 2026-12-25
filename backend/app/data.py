@@ -1,5 +1,6 @@
 import csv
 import re
+from datetime import date
 from pathlib import Path
 
 COLUMNS = {"company_number", "name", "old_name", "state", "incorporated",
@@ -53,6 +54,11 @@ def load(path: Path) -> list[dict]:
             problems.append(f"unknown state '{r['state']}'")
         if not status:
             problems.append(f"unknown status '{r['status']}'")
+        try:
+            incorporated = date.fromisoformat(r["incorporated"]).isoformat()
+        except ValueError:
+            incorporated = ""
+            problems.append("bad incorporation date")
         if not (capital.isdecimal() and int(capital) <= MAX_CAPITAL):
             problems.append("bad capital")
         seen.add(number)
@@ -61,7 +67,8 @@ def load(path: Path) -> list[dict]:
             continue
         companies.append({
             "company_number": number, "name": r["name"], "old_name": r["old_name"],
-            "state": state, "status": status, "paid_up_capital_inr": int(capital),
+            "state": state, "incorporated": incorporated, "status": status,
+            "paid_up_capital_inr": int(capital),
             "_name": normalize(r["name"]), "_old": normalize(r["old_name"]),
         })
     if errors:

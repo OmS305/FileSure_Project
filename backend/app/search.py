@@ -25,7 +25,8 @@ def match_name(query: str, name: str):
 
 
 def search(companies, name="", number="", state="", statuses=(), min_capital=0,
-           max_capital=100_000_000, sort_by="relevance", order="asc", page=1, limit=20):
+           max_capital=100_000_000, incorporated_from="", incorporated_to="",
+           sort_by="relevance", order="asc", page=1, limit=20):
     query, number = normalize(name), number.strip().upper()
     if name.strip() and not query:
         query = name.strip().lower()  # only a suffix or symbols was typed
@@ -36,6 +37,10 @@ def search(companies, name="", number="", state="", statuses=(), min_capital=0,
         if state and c["state"] != state:
             continue
         if statuses and c["status"] not in statuses:
+            continue
+        if incorporated_from and c["incorporated"] < incorporated_from:
+            continue
+        if incorporated_to and c["incorporated"] > incorporated_to:
             continue
         if not min_capital <= c["paid_up_capital_inr"] <= max_capital:
             continue
@@ -61,7 +66,9 @@ def search(companies, name="", number="", state="", statuses=(), min_capital=0,
     if sort_by == "relevance":
         hits.sort(key=lambda h: h[0])
     else:
-        key = "paid_up_capital_inr" if sort_by == "capital" else "name"
+        key = {"capital": "paid_up_capital_inr", "incorporated": "incorporated"}.get(
+            sort_by, "name"
+        )
         hits.sort(key=lambda h: h[1][key], reverse=order == "desc")
 
     start = (page - 1) * limit

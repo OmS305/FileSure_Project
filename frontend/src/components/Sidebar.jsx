@@ -11,6 +11,21 @@ export default function Sidebar({ filters, update, onReset }) {
         onChange={(status) => update({ status })} />
       <CapitalSlider min={filters.min_capital} max={filters.max_capital}
         onChange={(min_capital, max_capital) => update({ min_capital, max_capital })} />
+      <fieldset className="space-y-2">
+        <legend className="text-sm font-medium">Date incorporated</legend>
+        <label className="block">
+          <span className="mb-1 block text-xs text-slate-500">From</span>
+          <input className="field" type="date" value={filters.incorporated_from}
+            max={filters.incorporated_to || undefined}
+            onChange={(e) => update({ incorporated_from: e.target.value })} />
+        </label>
+        <label className="block">
+          <span className="mb-1 block text-xs text-slate-500">To</span>
+          <input className="field" type="date" value={filters.incorporated_to}
+            min={filters.incorporated_from || undefined}
+            onChange={(e) => update({ incorporated_to: e.target.value })} />
+        </label>
+      </fieldset>
       <button className="text-sm underline" onClick={onReset}>Reset filters</button>
     </aside>
   );
