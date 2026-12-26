@@ -1,0 +1,2844 @@
+{
+  "responderUsername": "GitHub Copilot",
+  "initialLocation": "panel",
+  "requests": [
+    {
+      "requestId": "23212265-a212-47fb-af1e-e8adf4d12270",
+      "message": {
+        "parts": [
+          {
+            "range": {
+              "start": 0,
+              "endExclusive": 102
+            },
+            "editorRange": {
+              "startLineNumber": 1,
+              "startColumn": 1,
+              "endLineNumber": 1,
+              "endColumn": 103
+            },
+            "text": "add a incorporated date filter too and also the date incorporated should be visible in company details",
+            "kind": "text"
+          }
+        ],
+        "text": "add a incorporated date filter too and also the date incorporated should be visible in company details"
+      },
+      "variableData": {
+        "variables": [
+          {
+            "kind": "file",
+            "id": "file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/index.css",
+            "name": "file:index.css",
+            "value": {
+              "$mid": 1,
+              "fsPath": "c:\\Users\\Hp\\OneDrive\\Desktop\\FileSure_Project\\frontend\\src\\index.css",
+              "_sep": 1,
+              "external": "file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/index.css",
+              "path": "/c:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/index.css",
+              "scheme": "file"
+            }
+          }
+        ]
+      },
+      "response": [
+        {
+          "kind": "autoModeResolution",
+          "resolved": {
+            "id": "gpt-6-luna",
+            "name": "gpt-6-luna",
+            "reason": "Copilot Fusion selected GPT-6 Luna because it was the best choice out of the models available in your plan."
+          },
+          "fusion": true
+        },
+        {
+          "kind": "toolInvocationSerialized",
+          "toolCallId": "call_6aa1a4cc993a4c9aafb4268fd50ce384",
+          "toolId": "rename_chat",
+          "source": {
+            "type": "internal",
+            "label": "Built-In"
+          },
+          "invocationMessage": "Renaming chat",
+          "pastTenseMessage": "Requested chat rename",
+          "isConfirmed": {
+            "type": 1
+          },
+          "isComplete": true,
+          "presentation": "hidden",
+          "summary": {
+            "kind": "unknown"
+          },
+          "resultDetails": {
+            "input": "{\n  \"title\": \"Incorporation date filter\",\n  \"automatic\": true\n}",
+            "inputLanguage": "json",
+            "output": [
+              {
+                "type": "embed",
+                "value": "Renaming chat.",
+                "isText": true,
+                "mimeType": "text/plain"
+              }
+            ],
+            "isError": false
+          }
+        },
+        {
+          "kind": "toolInvocationSerialized",
+          "toolCallId": "call_29614bcd6f9d44479098cd4f1ad5c4cd",
+          "toolId": "rg",
+          "source": {
+            "type": "internal",
+            "label": "Built-In"
+          },
+          "invocationMessage": {
+            "value": "Search for `incorporat|company details|Company Details|companyDetail|date filter`",
+            "isTrusted": false,
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false
+          },
+          "pastTenseMessage": {
+            "value": "Search for `incorporat|company details|Company Details|companyDetail|date filter`",
+            "isTrusted": false,
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false
+          },
+          "isConfirmed": {
+            "type": 1
+          },
+          "isComplete": true,
+          "summary": {
+            "kind": "search",
+            "queries": [
+              "incorporat|company details|Company Details|companyDetail|date filter"
+            ],
+            "searchKind": "text"
+          },
+          "toolSpecificData": {
+            "kind": "search"
+          },
+          "isAttachedToThinking": false
+        },
+        {
+          "kind": "toolInvocationSerialized",
+          "toolCallId": "call_1644eb41f32545c698b967da1167f431",
+          "toolId": "powershell",
+          "source": {
+            "type": "internal",
+            "label": "Built-In"
+          },
+          "invocationMessage": {
+            "value": "Running `git status --short; Get-ChildItem -Force`",
+            "isTrusted": false,
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false
+          },
+          "isConfirmed": {
+            "type": 1
+          },
+          "isComplete": true,
+          "summary": {
+            "kind": "command"
+          },
+          "toolSpecificData": {
+            "kind": "terminal",
+            "commandLine": {
+              "original": "git status --short; Get-ChildItem -Force"
+            },
+            "editable": false,
+            "intention": "Check worktree and repository files",
+            "language": "powershell",
+            "terminalCommandOutput": {
+              "text": "    Directory: C:\\Users\\Hp\\OneDrive\\Desktop\\FileSure_Project\r\n\r\n\r\nMode                 LastWriteTime         Length Name                                                                 \r\n----                 -------------         ------ ----                                                                 \r\ndarh-l        25-12-2026     23:16                .git                                                                 \r\ndar--l        25-12-2026     17:52                .github                                                              \r\nd----l        25-12-2026     18:17                backend                                                              \r\nd----l        25-12-2026     19:11                frontend                                                             \r\n-a---l        25-12-2026     17:56             73 .gitignore                                                           \r\n-a---l        25-12-2026     17:43            693 README.md\r\n"
+            },
+            "terminalCommandState": {
+              "exitCode": 0
+            }
+          },
+          "isAttachedToThinking": false
+        },
+        {
+          "value": "I’m locating the company listing and detail components, then I’ll wire the filter and displayed date to the existing data model.",
+          "isTrusted": false,
+          "supportThemeIcons": false,
+          "supportHtml": false,
+          "supportAlertSyntax": false
+        },
+        {
+          "kind": "toolInvocationSerialized",
+          "toolCallId": "call_8c807633b83f49d18611b234c86fbd44",
+          "toolId": "glob",
+          "source": {
+            "type": "internal",
+            "label": "Built-In"
+          },
+          "invocationMessage": {
+            "value": "Find files matching `frontend/**/package.json`",
+            "isTrusted": false,
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false
+          },
+          "pastTenseMessage": {
+            "value": "Find files matching `frontend/**/package.json`",
+            "isTrusted": false,
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false
+          },
+          "isConfirmed": {
+            "type": 1
+          },
+          "isComplete": true,
+          "summary": {
+            "kind": "search",
+            "queries": [
+              "frontend/**/package.json"
+            ],
+            "searchKind": "files"
+          },
+          "toolSpecificData": {
+            "kind": "search"
+          },
+          "isAttachedToThinking": false
+        },
+        {
+          "kind": "toolInvocationSerialized",
+          "toolCallId": "call_82783982c3b44034867186e38b690d78",
+          "toolId": "glob",
+          "source": {
+            "type": "internal",
+            "label": "Built-In"
+          },
+          "invocationMessage": {
+            "value": "Find files matching `frontend/src/**/*`",
+            "isTrusted": false,
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false
+          },
+          "pastTenseMessage": {
+            "value": "Find files matching `frontend/src/**/*`",
+            "isTrusted": false,
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false
+          },
+          "isConfirmed": {
+            "type": 1
+          },
+          "isComplete": true,
+          "summary": {
+            "kind": "search",
+            "queries": [
+              "frontend/src/**/*"
+            ],
+            "searchKind": "files"
+          },
+          "toolSpecificData": {
+            "kind": "search"
+          },
+          "isAttachedToThinking": false
+        },
+        {
+          "kind": "toolInvocationSerialized",
+          "toolCallId": "call_287a5890d6a5407cb72138629748d186",
+          "toolId": "rg",
+          "source": {
+            "type": "internal",
+            "label": "Built-In"
+          },
+          "invocationMessage": {
+            "value": "Search for `company|Company|founded|incorpor|registration|date`",
+            "isTrusted": false,
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false
+          },
+          "pastTenseMessage": {
+            "value": "Search for `company|Company|founded|incorpor|registration|date`",
+            "isTrusted": false,
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false
+          },
+          "isConfirmed": {
+            "type": 1
+          },
+          "isComplete": true,
+          "summary": {
+            "kind": "search",
+            "queries": [
+              "company|Company|founded|incorpor|registration|date"
+            ],
+            "searchKind": "text"
+          },
+          "toolSpecificData": {
+            "kind": "search"
+          },
+          "isAttachedToThinking": false
+        },
+        {
+          "kind": "thinking",
+          "id": "ea91932f-2f35-40ca-814f-19efc9296985",
+          "value": "**Exploring app components**\n\nI'm considering the app architecture, which involves files for the app, hooking into the sidebar, and utilizing filters and cards. I think I might need to integrate the API into the design and perhaps include some CSS around the lines. I want to ensure both the frontend and backend files are read in parallel to create an efficient search process. There’s a lot to consider, but I’m on it!",
+          "reasoningTimingSource": "provider",
+          "generatedTitle": "Exploring app components"
+        },
+        {
+          "kind": "toolInvocationSerialized",
+          "toolCallId": "call_32231a76862246f4ac6b528bbecfddc2",
+          "toolId": "view",
+          "source": {
+            "type": "internal",
+            "label": "Built-In"
+          },
+          "invocationMessage": {
+            "value": "Read [](file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/App.jsx)",
+            "isTrusted": false,
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false
+          },
+          "pastTenseMessage": {
+            "value": "Read [](file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/App.jsx)",
+            "isTrusted": false,
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false
+          },
+          "isConfirmed": {
+            "type": 1
+          },
+          "isComplete": true,
+          "summary": {
+            "kind": "read",
+            "resources": [
+              {
+                "uri": {
+                  "$mid": 1,
+                  "path": "/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/App.jsx",
+                  "scheme": "file"
+                }
+              }
+            ]
+          },
+          "resultDetails": {
+            "input": "{\n  \"path\": \"C:\\\\Users\\\\Hp\\\\OneDrive\\\\Desktop\\\\FileSure_Project\\\\frontend\\\\src\\\\App.jsx\"\n}",
+            "inputLanguage": "json",
+            "output": [
+              {
+                "type": "embed",
+                "value": "\ndiff --git a/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/App.jsx b/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/App.jsx\nindex 0000000..0000000 100644\n--- a/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/App.jsx\n+++ b/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/App.jsx\n@@ -1,37 +1,37 @@\n import { useState } from \"react\";\n import FilterChips from \"./components/FilterChips.jsx\";\n import Navbar from \"./components/Navbar.jsx\";\n import Results from \"./components/Results.jsx\";\n import SearchBar from \"./components/SearchBar.jsx\";\n import Sidebar from \"./components/Sidebar.jsx\";\n import SortSelect from \"./components/SortSelect.jsx\";\n import useCompanySearch from \"./hooks/useCompanySearch.js\";\n \n const EMPTY = {\n   name: \"\", company_number: \"\", state: \"\", status: [],\n   min_capital: 0, max_capital: 1e8, sort_by: \"relevance\", order: \"asc\", page: 1,\n };\n \n export default function App() {\n   const [filters, setFilters] = useState(EMPTY);\n   const search = useCompanySearch(filters);\n   const update = (change) => setFilters((f) => ({ ...f, page: 1, ...change }));\n \n   return (\n     <div id=\"home\" className=\"min-h-screen pt-3\">\n       <Navbar />\n       <SearchBar filters={filters} update={update} />\n       <div className=\"mx-auto grid max-w-6xl gap-6 p-4 md:grid-cols-[16rem_1fr]\">\n         <Sidebar filters={filters} update={update} onReset={() => setFilters(EMPTY)} />\n         <main>\n           <div className=\"mb-3 flex flex-wrap items-start justify-between gap-2\">\n             <FilterChips filters={filters} update={update} />\n             <SortSelect filters={filters} update={update} />\n           </div>\n           <Results {...search} page={filters.page} onPage={(page) => update({ page })} />\n         </main>\n       </div>\n     </div>\n   );\n }\n \n",
+                "isText": true,
+                "mimeType": "text/plain"
+              }
+            ],
+            "isError": false
+          },
+          "isAttachedToThinking": false
+        },
+        {
+          "kind": "toolInvocationSerialized",
+          "toolCallId": "call_025ae7dcc5fa4f2c8c1206d147818b0f",
+          "toolId": "view",
+          "source": {
+            "type": "internal",
+            "label": "Built-In"
+          },
+          "invocationMessage": {
+            "value": "Read [](file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/hooks/useCompanySearch.js)",
+            "isTrusted": false,
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false
+          },
+          "pastTenseMessage": {
+            "value": "Read [](file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/hooks/useCompanySearch.js)",
+            "isTrusted": false,
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false
+          },
+          "isConfirmed": {
+            "type": 1
+          },
+          "isComplete": true,
+          "summary": {
+            "kind": "read",
+            "resources": [
+              {
+                "uri": {
+                  "$mid": 1,
+                  "path": "/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/hooks/useCompanySearch.js",
+                  "scheme": "file"
+                }
+              }
+            ]
+          },
+          "resultDetails": {
+            "input": "{\n  \"path\": \"C:\\\\Users\\\\Hp\\\\OneDrive\\\\Desktop\\\\FileSure_Project\\\\frontend\\\\src\\\\hooks\\\\useCompanySearch.js\"\n}",
+            "inputLanguage": "json",
+            "output": [
+              {
+                "type": "embed",
+                "value": "\ndiff --git a/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/hooks/useCompanySearch.js b/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/hooks/useCompanySearch.js\nindex 0000000..0000000 100644\n--- a/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/hooks/useCompanySearch.js\n+++ b/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/hooks/useCompanySearch.js\n@@ -1,23 +1,23 @@\n import { useEffect, useState } from \"react\";\n import { fetchCompanies } from \"../api.js\";\n \n export default function useCompanySearch(filters) {\n   const [state, setState] = useState({ data: null, error: \"\", loading: true });\n \n   useEffect(() => {\n     const controller = new AbortController();\n     setState((s) => ({ ...s, loading: true }));\n     const timer = setTimeout(async () => {\n       try {\n         const data = await fetchCompanies(filters, controller.signal);\n         setState({ data, error: \"\", loading: false });\n       } catch (e) {\n         if (e.name !== \"AbortError\") setState({ data: null, error: e.message, loading: false });\n       }\n     }, 300);\n     return () => { clearTimeout(timer); controller.abort(); };\n   }, [filters]);\n \n   return state;\n }\n \n",
+                "isText": true,
+                "mimeType": "text/plain"
+              }
+            ],
+            "isError": false
+          },
+          "isAttachedToThinking": false
+        },
+        {
+          "kind": "toolInvocationSerialized",
+          "toolCallId": "call_e4a64ac759c646e0a3656f19b3f8de7d",
+          "toolId": "view",
+          "source": {
+            "type": "internal",
+            "label": "Built-In"
+          },
+          "invocationMessage": {
+            "value": "Read [](file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/Sidebar.jsx)",
+            "isTrusted": false,
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false
+          },
+          "pastTenseMessage": {
+            "value": "Read [](file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/Sidebar.jsx)",
+            "isTrusted": false,
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false
+          },
+          "isConfirmed": {
+            "type": 1
+          },
+          "isComplete": true,
+          "summary": {
+            "kind": "read",
+            "resources": [
+              {
+                "uri": {
+                  "$mid": 1,
+                  "path": "/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/Sidebar.jsx",
+                  "scheme": "file"
+                }
+              }
+            ]
+          },
+          "resultDetails": {
+            "input": "{\n  \"path\": \"C:\\\\Users\\\\Hp\\\\OneDrive\\\\Desktop\\\\FileSure_Project\\\\frontend\\\\src\\\\components\\\\Sidebar.jsx\"\n}",
+            "inputLanguage": "json",
+            "output": [
+              {
+                "type": "embed",
+                "value": "\ndiff --git a/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/Sidebar.jsx b/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/Sidebar.jsx\nindex 0000000..0000000 100644\n--- a/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/Sidebar.jsx\n+++ b/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/Sidebar.jsx\n@@ -1,18 +1,18 @@\n import { STATUSES } from \"../utils.js\";\n import CapitalSlider from \"./CapitalSlider.jsx\";\n import CheckboxGroup from \"./CheckboxGroup.jsx\";\n import StateSelect from \"./StateSelect.jsx\";\n \n export default function Sidebar({ filters, update, onReset }) {\n   return (\n     <aside className=\"h-fit space-y-6 rounded border border-slate-200 bg-white p-4\">\n       <StateSelect value={filters.state} onChange={(state) => update({ state })} />\n       <CheckboxGroup label=\"Status\" options={STATUSES} selected={filters.status}\n         onChange={(status) => update({ status })} />\n       <CapitalSlider min={filters.min_capital} max={filters.max_capital}\n         onChange={(min_capital, max_capital) => update({ min_capital, max_capital })} />\n       <button className=\"text-sm underline\" onClick={onReset}>Reset filters</button>\n     </aside>\n   );\n }\n \n",
+                "isText": true,
+                "mimeType": "text/plain"
+              }
+            ],
+            "isError": false
+          },
+          "isAttachedToThinking": false
+        },
+        {
+          "kind": "toolInvocationSerialized",
+          "toolCallId": "call_307372c85a1b4ffe93b709f81f3e9d9f",
+          "toolId": "view",
+          "source": {
+            "type": "internal",
+            "label": "Built-In"
+          },
+          "invocationMessage": {
+            "value": "Read [](file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/FilterChips.jsx)",
+            "isTrusted": false,
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false
+          },
+          "pastTenseMessage": {
+            "value": "Read [](file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/FilterChips.jsx)",
+            "isTrusted": false,
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false
+          },
+          "isConfirmed": {
+            "type": 1
+          },
+          "isComplete": true,
+          "summary": {
+            "kind": "read",
+            "resources": [
+              {
+                "uri": {
+                  "$mid": 1,
+                  "path": "/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/FilterChips.jsx",
+                  "scheme": "file"
+                }
+              }
+            ]
+          },
+          "resultDetails": {
+            "input": "{\n  \"path\": \"C:\\\\Users\\\\Hp\\\\OneDrive\\\\Desktop\\\\FileSure_Project\\\\frontend\\\\src\\\\components\\\\FilterChips.jsx\"\n}",
+            "inputLanguage": "json",
+            "output": [
+              {
+                "type": "embed",
+                "value": "\ndiff --git a/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/FilterChips.jsx b/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/FilterChips.jsx\nindex 0000000..0000000 100644\n--- a/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/FilterChips.jsx\n+++ b/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/FilterChips.jsx\n@@ -1,22 +1,22 @@\n import { formatCapital } from \"../utils.js\";\n \n export default function FilterChips({ filters: f, update }) {\n   const chips = [\n     f.name && [`Name: ${f.name}`, { name: \"\" }],\n     f.company_number && [`Number: ${f.company_number}`, { company_number: \"\" }],\n     f.state && [f.state, { state: \"\" }],\n     ...f.status.map((s) => [s, { status: f.status.filter((x) => x !== s) }]),\n     f.min_capital > 0 && [`From ${formatCapital(f.min_capital)}`, { min_capital: 0 }],\n     f.max_capital < 1e8 && [`Up to ${formatCapital(f.max_capital)}`, { max_capital: 1e8 }],\n   ].filter(Boolean);\n \n   return (\n     <div className=\"flex flex-wrap gap-2\">\n       {chips.map(([label, change]) => (\n         <button key={label} className=\"rounded-full bg-slate-200 px-3 py-1 text-sm\"\n           onClick={() => update(change)} aria-label={`Remove ${label}`}>{label} ×</button>\n       ))}\n     </div>\n   );\n }\n \n",
+                "isText": true,
+                "mimeType": "text/plain"
+              }
+            ],
+            "isError": false
+          },
+          "isAttachedToThinking": false
+        },
+        {
+          "kind": "toolInvocationSerialized",
+          "toolCallId": "call_aa9edbd2848f4c37a93936a4d89435ba",
+          "toolId": "view",
+          "source": {
+            "type": "internal",
+            "label": "Built-In"
+          },
+          "invocationMessage": {
+            "value": "Read [](file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/package.json)",
+            "isTrusted": false,
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false
+          },
+          "pastTenseMessage": {
+            "value": "Read [](file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/package.json)",
+            "isTrusted": false,
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false
+          },
+          "isConfirmed": {
+            "type": 1
+          },
+          "isComplete": true,
+          "summary": {
+            "kind": "read",
+            "resources": [
+              {
+                "uri": {
+                  "$mid": 1,
+                  "path": "/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/package.json",
+                  "scheme": "file"
+                }
+              }
+            ]
+          },
+          "resultDetails": {
+            "input": "{\n  \"path\": \"C:\\\\Users\\\\Hp\\\\OneDrive\\\\Desktop\\\\FileSure_Project\\\\frontend\\\\package.json\"\n}",
+            "inputLanguage": "json",
+            "output": [
+              {
+                "type": "embed",
+                "value": "\ndiff --git a/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/package.json b/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/package.json\nindex 0000000..0000000 100644\n--- a/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/package.json\n+++ b/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/package.json\n@@ -1,14 +1,14 @@\n {\n   \"name\": \"company-search\",\n   \"private\": true,\n   \"type\": \"module\",\n   \"scripts\": { \"dev\": \"vite\", \"build\": \"vite build\" },\n   \"dependencies\": { \"react\": \"^18.3.1\", \"react-dom\": \"^18.3.1\" },\n   \"devDependencies\": {\n     \"@tailwindcss/vite\": \"^4.0.0\",\n     \"@vitejs/plugin-react\": \"^4.3.0\",\n     \"tailwindcss\": \"^4.0.0\",\n     \"vite\": \"^6.0.0\"\n   }\n }\n \n",
+                "isText": true,
+                "mimeType": "text/plain"
+              }
+            ],
+            "isError": false
+          },
+          "isAttachedToThinking": false
+        },
+        {
+          "kind": "toolInvocationSerialized",
+          "toolCallId": "call_01b7fead545e469f94dbcdf4debc6507",
+          "toolId": "view",
+          "source": {
+            "type": "internal",
+            "label": "Built-In"
+          },
+          "invocationMessage": {
+            "value": "Read [](file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/CompanyCard.jsx)",
+            "isTrusted": false,
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false
+          },
+          "pastTenseMessage": {
+            "value": "Read [](file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/CompanyCard.jsx)",
+            "isTrusted": false,
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false
+          },
+          "isConfirmed": {
+            "type": 1
+          },
+          "isComplete": true,
+          "summary": {
+            "kind": "read",
+            "resources": [
+              {
+                "uri": {
+                  "$mid": 1,
+                  "path": "/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/CompanyCard.jsx",
+                  "scheme": "file"
+                }
+              }
+            ]
+          },
+          "resultDetails": {
+            "input": "{\n  \"path\": \"C:\\\\Users\\\\Hp\\\\OneDrive\\\\Desktop\\\\FileSure_Project\\\\frontend\\\\src\\\\components\\\\CompanyCard.jsx\"\n}",
+            "inputLanguage": "json",
+            "output": [
+              {
+                "type": "embed",
+                "value": "\ndiff --git a/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/CompanyCard.jsx b/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/CompanyCard.jsx\nindex 0000000..0000000 100644\n--- a/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/CompanyCard.jsx\n+++ b/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/CompanyCard.jsx\n@@ -1,50 +1,50 @@\n import { useState } from \"react\";\n import { formatCapital } from \"../utils.js\";\n \n function Detail({ label, value, wide }) {\n   return (\n     <div className={`rounded border border-slate-200 bg-slate-50 px-3 py-2 ${wide ? \"sm:col-span-2\" : \"\"}`}>\n       <dt className=\"text-xs text-slate-500\">{label}</dt>\n       <dd className=\"break-words font-medium tabular-nums\">{value}</dd>\n     </div>\n   );\n }\n \n export default function CompanyCard({ company: c }) {\n   const [open, setOpen] = useState(false);\n   const fullCapital = `₹${c.paid_up_capital_inr.toLocaleString(\"en-IN\")}`;\n   const shortCapital = formatCapital(c.paid_up_capital_inr);\n \n   return (\n     <li className=\"mb-3 overflow-hidden rounded-lg border border-slate-300 bg-white\">\n       <button type=\"button\" aria-expanded={open} onClick={() => setOpen(!open)}\n         className=\"flex w-full cursor-pointer items-center justify-between gap-3 p-4 text-left hover:bg-slate-50\">\n         <span>\n           <span className=\"block text-lg font-semibold\">{c.name}</span>\n           {c.reasons.length > 0 && (\n             <span className=\"block text-sm text-emerald-700\">{c.reasons.join(\"; \")}</span>\n           )}\n         </span>\n         <span className=\"shrink-0 text-sm underline\">{open ? \"Hide details\" : \"Show details\"}</span>\n       </button>\n \n       {!open ? (\n         <dl className=\"grid gap-2 px-4 pb-4 sm:grid-cols-3\">\n           <Detail label=\"State\" value={c.state} />\n           <Detail label=\"Status\" value={c.status} />\n           <Detail label=\"Paid-up capital\" value={shortCapital} />\n         </dl>\n       ) : (\n         <dl className=\"grid gap-2 border-t border-slate-200 p-4 sm:grid-cols-2\">\n           <Detail label=\"Current name\" value={c.name} wide />\n           <Detail label=\"Previous name\" value={c.old_name || \"None recorded\"} wide />\n           <Detail label=\"Company number\" value={c.company_number} />\n           <Detail label=\"State\" value={c.state} />\n           <Detail label=\"Status\" value={c.status} />\n           <Detail label=\"Paid-up capital\"\n             value={c.paid_up_capital_inr >= 1e5 ? `${fullCapital} (${shortCapital})` : fullCapital} />\n         </dl>\n       )}\n     </li>\n   );\n }\n",
+                "isText": true,
+                "mimeType": "text/plain"
+              }
+            ],
+            "isError": false
+          },
+          "isAttachedToThinking": false
+        },
+        {
+          "kind": "toolInvocationSerialized",
+          "toolCallId": "call_eaab148ae61c4f70ab5e195e38fb895f",
+          "toolId": "view",
+          "source": {
+            "type": "internal",
+            "label": "Built-In"
+          },
+          "invocationMessage": {
+            "value": "Read [](file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/api.js)",
+            "isTrusted": false,
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false
+          },
+          "pastTenseMessage": {
+            "value": "Read [](file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/api.js)",
+            "isTrusted": false,
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false
+          },
+          "isConfirmed": {
+            "type": 1
+          },
+          "isComplete": true,
+          "summary": {
+            "kind": "read",
+            "resources": [
+              {
+                "uri": {
+                  "$mid": 1,
+                  "path": "/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/api.js",
+                  "scheme": "file"
+                }
+              }
+            ]
+          },
+          "resultDetails": {
+            "input": "{\n  \"path\": \"C:\\\\Users\\\\Hp\\\\OneDrive\\\\Desktop\\\\FileSure_Project\\\\frontend\\\\src\\\\api.js\"\n}",
+            "inputLanguage": "json",
+            "output": [
+              {
+                "type": "embed",
+                "value": "\ndiff --git a/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/api.js b/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/api.js\nindex 0000000..0000000 100644\n--- a/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/api.js\n+++ b/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/api.js\n@@ -1,12 +1,12 @@\n const BASE = import.meta.env.VITE_API_URL || \"http://localhost:8000\";\n \n export async function fetchCompanies(filters, signal) {\n   const params = new URLSearchParams();\n   Object.entries(filters).forEach(([key, value]) =>\n     [value].flat().forEach((v) => v !== \"\" && params.append(key, v))\n   );\n   const res = await fetch(`${BASE}/api/companies?${params}`, { signal });\n   if (!res.ok) throw new Error((await res.json().catch(() => ({}))).detail || \"Search failed\");\n   return res.json();\n }\n \n",
+                "isText": true,
+                "mimeType": "text/plain"
+              }
+            ],
+            "isError": false
+          },
+          "isAttachedToThinking": false
+        },
+        {
+          "kind": "toolInvocationSerialized",
+          "toolCallId": "call_adad7b2a11564d0e8002e2b7fc6a98c1",
+          "toolId": "rg",
+          "source": {
+            "type": "internal",
+            "label": "Built-In"
+          },
+          "invocationMessage": {
+            "value": "Search for `incorpor|date_of|company_number|Company`",
+            "isTrusted": false,
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false
+          },
+          "pastTenseMessage": {
+            "value": "Search for `incorpor|date_of|company_number|Company`",
+            "isTrusted": false,
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false
+          },
+          "isConfirmed": {
+            "type": 1
+          },
+          "isComplete": true,
+          "summary": {
+            "kind": "search",
+            "queries": [
+              "incorpor|date_of|company_number|Company"
+            ],
+            "searchKind": "text"
+          },
+          "toolSpecificData": {
+            "kind": "search"
+          },
+          "isAttachedToThinking": false
+        },
+        {
+          "kind": "thinking",
+          "id": "b7904edc-31db-406c-b360-2d28645e843c",
+          "value": "**Evaluating date API integration**\n\nI need to check if the backend already has the date API incorporated. It’s important for me to inspect the main, search, data tests, and other component styles to see how they’re set up. I’ll also need to determine if there's support for range filtering in the query. It's crucial to confirm these details to ensure everything functions smoothly. Let’s dive into those components!",
+          "reasoningTimingSource": "provider",
+          "reasoningStartedAt": 1798221554256,
+          "reasoningDurationMs": 1204,
+          "generatedTitle": "Evaluating date API integration"
+        },
+        {
+          "kind": "toolInvocationSerialized",
+          "toolCallId": "call_a15486c7778d4f5dbe5e20bf9263dbf5",
+          "toolId": "view",
+          "source": {
+            "type": "internal",
+            "label": "Built-In"
+          },
+          "invocationMessage": {
+            "value": "Read [](file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/app/main.py)",
+            "isTrusted": false,
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false
+          },
+          "pastTenseMessage": {
+            "value": "Read [](file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/app/main.py)",
+            "isTrusted": false,
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false
+          },
+          "isConfirmed": {
+            "type": 1
+          },
+          "isComplete": true,
+          "summary": {
+            "kind": "read",
+            "resources": [
+              {
+                "uri": {
+                  "$mid": 1,
+                  "path": "/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/app/main.py",
+                  "scheme": "file"
+                }
+              }
+            ]
+          },
+          "resultDetails": {
+            "input": "{\n  \"path\": \"C:\\\\Users\\\\Hp\\\\OneDrive\\\\Desktop\\\\FileSure_Project\\\\backend\\\\app\\\\main.py\"\n}",
+            "inputLanguage": "json",
+            "output": [
+              {
+                "type": "embed",
+                "value": "\ndiff --git a/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/app/main.py b/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/app/main.py\nindex 0000000..0000000 100644\n--- a/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/app/main.py\n+++ b/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/app/main.py\n@@ -1,48 +1,48 @@\n import os\n from pathlib import Path\n from typing import Literal\n \n from fastapi import FastAPI, HTTPException, Query\n from fastapi.middleware.cors import CORSMiddleware\n \n from .data import MAX_CAPITAL, STATES, STATUSES, load\n from .search import search\n \n CSV_PATH = Path(os.getenv(\"CSV_PATH\", Path(__file__).parent.parent / \"data\" / \"companies.csv\"))\n COMPANIES = load(CSV_PATH)\n \n app = FastAPI(title=\"Company Search\")\n app.add_middleware(\n     CORSMiddleware,\n     allow_origins=os.getenv(\"ALLOWED_ORIGINS\", \"http://localhost:5173\").split(\",\"),\n     allow_methods=[\"GET\"],\n )\n \n \n @app.get(\"/health\")\n def health():\n     return {\"status\": \"ok\", \"records\": len(COMPANIES)}\n \n \n @app.get(\"/api/companies\")\n def companies(\n     name: str = Query(\"\", max_length=200),\n     company_number: str = Query(\"\", max_length=21),\n     state: str = \"\",\n     status: list[str] = Query([]),\n     min_capital: int = Query(0, ge=0, le=MAX_CAPITAL),\n     max_capital: int = Query(MAX_CAPITAL, ge=0, le=MAX_CAPITAL),\n     sort_by: Literal[\"relevance\", \"name\", \"capital\"] = \"relevance\",\n     order: Literal[\"asc\", \"desc\"] = \"asc\",\n     page: int = Query(1, ge=1),\n     limit: int = Query(20, ge=1, le=50),\n ):\n     if state and state not in STATES:\n         raise HTTPException(422, \"Unknown state\")\n     if any(s not in STATUSES for s in status):\n         raise HTTPException(422, \"Unknown status\")\n     if min_capital > max_capital:\n         raise HTTPException(422, \"Minimum capital is above maximum\")\n     return search(COMPANIES, name, company_number, state, status,\n                   min_capital, max_capital, sort_by, order, page, limit)\n \n",
+                "isText": true,
+                "mimeType": "text/plain"
+              }
+            ],
+            "isError": false
+          },
+          "isAttachedToThinking": false
+        },
+        {
+          "kind": "toolInvocationSerialized",
+          "toolCallId": "call_bd89a2a333d2441b992f6b2ff80fe884",
+          "toolId": "view",
+          "source": {
+            "type": "internal",
+            "label": "Built-In"
+          },
+          "invocationMessage": {
+            "value": "Read [](file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/app/search.py)",
+            "isTrusted": false,
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false
+          },
+          "pastTenseMessage": {
+            "value": "Read [](file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/app/search.py)",
+            "isTrusted": false,
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false
+          },
+          "isConfirmed": {
+            "type": 1
+          },
+          "isComplete": true,
+          "summary": {
+            "kind": "read",
+            "resources": [
+              {
+                "uri": {
+                  "$mid": 1,
+                  "path": "/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/app/search.py",
+                  "scheme": "file"
+                }
+              }
+            ]
+          },
+          "resultDetails": {
+            "input": "{\n  \"path\": \"C:\\\\Users\\\\Hp\\\\OneDrive\\\\Desktop\\\\FileSure_Project\\\\backend\\\\app\\\\search.py\"\n}",
+            "inputLanguage": "json",
+            "output": [
+              {
+                "type": "embed",
+                "value": "\ndiff --git a/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/app/search.py b/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/app/search.py\nindex 0000000..0000000 100644\n--- a/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/app/search.py\n+++ b/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/app/search.py\n@@ -1,73 +1,73 @@\n from rapidfuzz import fuzz\n \n from .data import normalize\n \n CUTOFF = 80  # tune with real queries\n \n \n def match_name(query: str, name: str):\n     \"\"\"Return (tier, score, label) or None. A lower tier is a better match.\"\"\"\n     if not name:\n         return None\n     q, n = query.replace(\" \", \"\"), name.replace(\" \", \"\")\n     if q == n:\n         return 0, 100, \"Exact\"\n     if n.startswith(q):\n         return 1, 100, \"Starts with\"\n     if q in n:\n         return 2, 100, \"Partial\"\n     if len(q) < 4:\n         return None\n     words = query.split()\n     per_word = sum(max(fuzz.ratio(w, x) for x in name.split()) for w in words) / len(words)\n     score = max(fuzz.ratio(q, n), fuzz.token_sort_ratio(query, name), per_word)\n     return (3, score, \"Similar\") if score >= CUTOFF else None\n \n \n def search(companies, name=\"\", number=\"\", state=\"\", statuses=(), min_capital=0,\n            max_capital=100_000_000, sort_by=\"relevance\", order=\"asc\", page=1, limit=20):\n     query, number = normalize(name), number.strip().upper()\n     if name.strip() and not query:\n         query = name.strip().lower()  # only a suffix or symbols was typed\n     hits = []\n     for c in companies:\n         if number and number not in c[\"company_number\"]:\n             continue\n         if state and c[\"state\"] != state:\n             continue\n         if statuses and c[\"status\"] not in statuses:\n             continue\n         if not min_capital <= c[\"paid_up_capital_inr\"] <= max_capital:\n             continue\n         rank, reasons = (0, 0), []\n         if query:\n             found = []\n             for field, label, weight in ((\"_name\", \"current name\", 0), (\"_old\", \"previous name\", 1)):\n                 m = match_name(query, c[field])\n                 if m:\n                     found.append(((m[0] * 2 + weight, -m[1]), f\"{m[2]} {label} match\"))\n             if not found:\n                 continue\n             rank, reason = min(found)\n             reasons.append(reason)\n         if number:\n             exact = number == c[\"company_number\"]\n             reasons.append(f\"{'Exact' if exact else 'Partial'} company number match\")\n             if exact:\n                 rank = (-1, 0)\n         hits.append((rank, c, reasons))\n \n     hits.sort(key=lambda h: h[1][\"name\"].lower())\n     if sort_by == \"relevance\":\n         hits.sort(key=lambda h: h[0])\n     else:\n         key = \"paid_up_capital_inr\" if sort_by == \"capital\" else \"name\"\n         hits.sort(key=lambda h: h[1][key], reverse=order == \"desc\")\n \n     start = (page - 1) * limit\n     return {\n         \"total\": len(hits), \"page\": page, \"total_pages\": -(-len(hits) // limit),\n         \"results\": [{**{k: v for k, v in c.items() if not k.startswith(\"_\")},\n                      \"reasons\": r} for _, c, r in hits[start:start + limit]],\n     }\n \n",
+                "isText": true,
+                "mimeType": "text/plain"
+              }
+            ],
+            "isError": false
+          },
+          "isAttachedToThinking": false
+        },
+        {
+          "kind": "toolInvocationSerialized",
+          "toolCallId": "call_443cd1537dab4c00a2d2fdf9ff639efe",
+          "toolId": "view",
+          "source": {
+            "type": "internal",
+            "label": "Built-In"
+          },
+          "invocationMessage": {
+            "value": "Read [](file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/app/data.py)",
+            "isTrusted": false,
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false
+          },
+          "pastTenseMessage": {
+            "value": "Read [](file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/app/data.py)",
+            "isTrusted": false,
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false
+          },
+          "isConfirmed": {
+            "type": 1
+          },
+          "isComplete": true,
+          "summary": {
+            "kind": "read",
+            "resources": [
+              {
+                "uri": {
+                  "$mid": 1,
+                  "path": "/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/app/data.py",
+                  "scheme": "file"
+                }
+              }
+            ]
+          },
+          "resultDetails": {
+            "input": "{\n  \"path\": \"C:\\\\Users\\\\Hp\\\\OneDrive\\\\Desktop\\\\FileSure_Project\\\\backend\\\\app\\\\data.py\"\n}",
+            "inputLanguage": "json",
+            "output": [
+              {
+                "type": "embed",
+                "value": "\ndiff --git a/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/app/data.py b/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/app/data.py\nindex 0000000..0000000 100644\n--- a/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/app/data.py\n+++ b/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/app/data.py\n@@ -1,70 +1,70 @@\n import csv\n import re\n from pathlib import Path\n \n COLUMNS = {\"company_number\", \"name\", \"old_name\", \"state\", \"incorporated\",\n            \"status\", \"paid_up_capital_inr\"}\n NUMBER = re.compile(r\"U\\d{5}[A-Z]{2}\\d{4}(?:PTC|PLC)\\d{6}\")\n STATUSES = [\"Active\", \"Under Liquidation\", \"Amalgamated\", \"Strike Off\"]\n STATES = \"\"\"Andhra Pradesh|Arunachal Pradesh|Assam|Bihar|Chhattisgarh|Goa|Gujarat|Haryana|\n Himachal Pradesh|Jharkhand|Karnataka|Kerala|Madhya Pradesh|Maharashtra|Manipur|Meghalaya|\n Mizoram|Nagaland|Odisha|Punjab|Rajasthan|Sikkim|Tamil Nadu|Telangana|Tripura|Uttar Pradesh|\n Uttarakhand|West Bengal|Andaman and Nicobar Islands|Chandigarh|\n Dadra and Nagar Haveli and Daman and Diu|Delhi|Jammu and Kashmir|Ladakh|Lakshadweep|\n Puducherry\"\"\".replace(\"\\n\", \"\").split(\"|\")\n MAX_CAPITAL = 100_000_000\n SUFFIX = re.compile(r\"(\\s+(private|pvt|limited|ltd))+$\")\n \n \n def normalize(text: str) -> str:\n     text = text.lower().replace(\"&\", \" and \").replace(\".\", \"\")\n     text = \" \".join(re.sub(r\"[^a-z0-9]+\", \" \", text).split())\n     return SUFFIX.sub(\"\", text)\n \n \n def load(path: Path) -> list[dict]:\n     \"\"\"Read and validate the whole CSV. Any bad row stops the load.\"\"\"\n     with open(path, newline=\"\", encoding=\"utf-8-sig\") as f:\n         reader = csv.DictReader(f)\n         missing = COLUMNS - set(reader.fieldnames or [])\n         if missing:\n             raise ValueError(f\"Missing columns: {sorted(missing)}\")\n         rows = list(reader)\n     if not rows:\n         raise ValueError(\"CSV has no rows\")\n \n     states = {s.lower(): s for s in STATES}\n     statuses = {s.lower(): s for s in STATUSES}\n     seen, errors, companies = set(), [], []\n     for line, row in enumerate(rows, start=2):\n         r = {k: (row[k] or \"\").strip() for k in COLUMNS}\n         number = r[\"company_number\"].upper()\n         state = states.get(r[\"state\"].lower())\n         status = statuses.get(r[\"status\"].lower())\n         capital = r[\"paid_up_capital_inr\"]\n         problems = []\n         if not NUMBER.fullmatch(number):\n             problems.append(\"bad company number\")\n         if number in seen:\n             problems.append(\"duplicate company number\")\n         if not r[\"name\"]:\n             problems.append(\"empty name\")\n         if not state:\n             problems.append(f\"unknown state '{r['state']}'\")\n         if not status:\n             problems.append(f\"unknown status '{r['status']}'\")\n         if not (capital.isdecimal() and int(capital) <= MAX_CAPITAL):\n             problems.append(\"bad capital\")\n         seen.add(number)\n         if problems:\n             errors.append(f\"line {line}: {', '.join(problems)}\")\n             continue\n         companies.append({\n             \"company_number\": number, \"name\": r[\"name\"], \"old_name\": r[\"old_name\"],\n             \"state\": state, \"status\": status, \"paid_up_capital_inr\": int(capital),\n             \"_name\": normalize(r[\"name\"]), \"_old\": normalize(r[\"old_name\"]),\n         })\n     if errors:\n         raise ValueError(\"Invalid CSV:\\n\" + \"\\n\".join(errors[:20]))\n     return companies\n \n",
+                "isText": true,
+                "mimeType": "text/plain"
+              }
+            ],
+            "isError": false
+          },
+          "isAttachedToThinking": false
+        },
+        {
+          "kind": "toolInvocationSerialized",
+          "toolCallId": "call_0c8c34ce5f924d6b8cdee3fe2568cf7d",
+          "toolId": "view",
+          "source": {
+            "type": "internal",
+            "label": "Built-In"
+          },
+          "invocationMessage": {
+            "value": "Read [](file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/CapitalSlider.jsx)",
+            "isTrusted": false,
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false
+          },
+          "pastTenseMessage": {
+            "value": "Read [](file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/CapitalSlider.jsx)",
+            "isTrusted": false,
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false
+          },
+          "isConfirmed": {
+            "type": 1
+          },
+          "isComplete": true,
+          "summary": {
+            "kind": "read",
+            "resources": [
+              {
+                "uri": {
+                  "$mid": 1,
+                  "path": "/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/CapitalSlider.jsx",
+                  "scheme": "file"
+                }
+              }
+            ]
+          },
+          "resultDetails": {
+            "input": "{\n  \"path\": \"C:\\\\Users\\\\Hp\\\\OneDrive\\\\Desktop\\\\FileSure_Project\\\\frontend\\\\src\\\\components\\\\CapitalSlider.jsx\"\n}",
+            "inputLanguage": "json",
+            "output": [
+              {
+                "type": "embed",
+                "value": "\ndiff --git a/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/CapitalSlider.jsx b/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/CapitalSlider.jsx\nindex 0000000..0000000 100644\n--- a/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/CapitalSlider.jsx\n+++ b/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/CapitalSlider.jsx\n@@ -1,92 +1,92 @@\n import { CAPITAL_STEPS, formatCapital } from \"../utils.js\";\n \n // The thumbs move across preset steps, so small amounts are as easy to pick as large ones.\n const LAST = CAPITAL_STEPS.length - 1;\n \n export default function CapitalSlider({ min, max, onChange }) {\n   const low = CAPITAL_STEPS.indexOf(min);\n   const high = CAPITAL_STEPS.indexOf(max);\n   const percent = (i) => (i / LAST) * 100;\n \n   const selectCheckpoint = (i) => {\n     const distLow = Math.abs(i - low);\n     const distHigh = Math.abs(i - high);\n \n     // Move the closer endpoint; if equidistant, pull max down or min up\n     if (distLow < distHigh || (distLow === distHigh && i < low)) {\n       onChange(CAPITAL_STEPS[Math.min(i, high)], max);\n     } else {\n       onChange(min, CAPITAL_STEPS[Math.max(i, low)]);\n     }\n   };\n \n   const thumb = (label, index, onIndex, raised) => (\n     <input\n       type=\"range\"\n       className={`range opacity-0 ${raised ? \"z-10\" : \"\"}`}\n       aria-label={label}\n       aria-valuetext={formatCapital(CAPITAL_STEPS[index])}\n       min={0}\n       max={LAST}\n       step={1}\n       value={index}\n       onChange={(e) => onIndex(Number(e.target.value))}\n     />\n   );\n \n   return (\n     <fieldset>\n       <legend className=\"text-sm font-medium\">Paid-up capital</legend>\n       <p className=\"mb-2\">\n         {formatCapital(min)} to {formatCapital(max)}\n       </p>\n       <div className=\"relative h-6\">\n         {/* Thin track line (h-1 / 4px) centered vertically */}\n         <div className=\"absolute inset-x-0 top-1/2 h-1 -translate-y-1/2 rounded-full bg-slate-200\" />\n         <div\n           className=\"absolute top-1/2 h-1 -translate-y-1/2 rounded-full bg-emerald-600\"\n           style={{ left: `${percent(low)}%`, right: `${100 - percent(high)}%` }}\n         />\n \n         {/* Clickable Checkpoints & Ring Endpoints */}\n         {CAPITAL_STEPS.map((step, i) => {\n           const isEndpoint = i === low || i === high;\n           const isActive = i > low && i < high;\n \n           return (\n             <button\n               key={step}\n               type=\"button\"\n               onClick={() => selectCheckpoint(i)}\n               aria-label={`Set capital to ${formatCapital(step)}`}\n               className=\"group absolute top-1/2 z-20 flex h-6 w-6 -translate-x-1/2 -translate-y-1/2 cursor-pointer items-center justify-center rounded-full focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500\"\n               style={{ left: `${percent(i)}%` }}\n             >\n               <span\n                 className={`h-3 w-3 rounded-full transition-transform group-hover:scale-110 ${\n                   isEndpoint\n                     ? \"border-2 border-emerald-600 bg-white\"\n                     : isActive\n                     ? \"bg-emerald-600\"\n                     : \"bg-slate-300 group-hover:bg-slate-400\"\n                 }`}\n               />\n             </button>\n           );\n         })}\n \n         {thumb(\n           \"Minimum capital\",\n           low,\n           (i) => onChange(CAPITAL_STEPS[Math.min(i, high)], max),\n           low > LAST / 2\n         )}\n         {thumb(\n           \"Maximum capital\",\n           high,\n           (i) => onChange(min, CAPITAL_STEPS[Math.max(i, low)])\n         )}\n       </div>\n     </fieldset>\n   );\n }\n",
+                "isText": true,
+                "mimeType": "text/plain"
+              }
+            ],
+            "isError": false
+          },
+          "isAttachedToThinking": false
+        },
+        {
+          "kind": "toolInvocationSerialized",
+          "toolCallId": "call_7cf55993778c42049090223be670f40c",
+          "toolId": "view",
+          "source": {
+            "type": "internal",
+            "label": "Built-In"
+          },
+          "invocationMessage": {
+            "value": "Read [](file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/index.css), lines 1 to 180",
+            "isTrusted": false,
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false
+          },
+          "pastTenseMessage": {
+            "value": "Read [](file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/index.css), lines 1 to 180",
+            "isTrusted": false,
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false
+          },
+          "isConfirmed": {
+            "type": 1
+          },
+          "isComplete": true,
+          "summary": {
+            "kind": "read",
+            "resources": [
+              {
+                "uri": {
+                  "$mid": 1,
+                  "path": "/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/index.css",
+                  "scheme": "file"
+                }
+              }
+            ]
+          },
+          "resultDetails": {
+            "input": "{\n  \"path\": \"C:\\\\Users\\\\Hp\\\\OneDrive\\\\Desktop\\\\FileSure_Project\\\\frontend\\\\src\\\\index.css\",\n  \"view_range\": [\n    1,\n    180\n  ]\n}",
+            "inputLanguage": "json",
+            "output": [
+              {
+                "type": "embed",
+                "value": "\ndiff --git a/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/index.css b/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/index.css\nindex 0000000..0000000 100644\n--- a/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/index.css\n+++ b/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/index.css\n@@ -1,180 +1,180 @@\n @import url(\"https://fonts.googleapis.com/css2?family=Montserrat:wght@800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap\");\n @import \"tailwindcss\";\n \n @theme {\n   --color-brand: #a961ba;\n }\n \n :root {\n   --primary: #a47dab;\n   --primary-hover: #906f96;\n   --light-purple: #f3edf5;\n   --soft-lavender: #f8f4f9;\n   --background: #ffffff;\n   --secondary: #fafafc;\n   --primary-text: #1c2939;\n   --secondary-text: #626262;\n   --muted-text: #92929a;\n   --border: #e5e1e7;\n   font-family: \"Plus Jakarta Sans\", ui-sans-serif, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif;\n   color: var(--primary-text);\n   background: var(--background);\n   font-synthesis: none;\n   text-rendering: optimizeLegibility;\n }\n \n * { box-sizing: border-box; }\n html { background: var(--background); }\n \n body {\n   min-width: 320px;\n   min-height: 100vh;\n   margin: 0;\n   color: var(--primary-text);\n   background: var(--background);\n   position: relative;\n   isolation: isolate;\n   -webkit-font-smoothing: antialiased;\n   -moz-osx-font-smoothing: grayscale;\n   overflow-x: hidden;\n }\n \n body::before {\n   content: \"\";\n   position: fixed;\n   inset: -25%;\n   z-index: -1;\n   pointer-events: none;\n   background:\n     radial-gradient(circle at 20% 25%, rgba(169, 97, 186, 0.38), transparent 28%),\n     radial-gradient(circle at 80% 20%, rgba(164, 125, 171, 0.35), transparent 25%),\n     radial-gradient(circle at 55% 75%, rgba(243, 237, 245, 0.95), transparent 39%),\n     radial-gradient(circle at 15% 80%, rgba(169, 97, 186, 0.28), transparent 25%);\n   filter: blur(42px);\n   animation: auroraDrift 10s ease-in-out infinite alternate;\n   will-change: transform;\n }\n \n @keyframes auroraDrift {\n   0% {\n     transform: translate3d(-4%, -2%, 0) scale(1);\n   }\n   50% {\n     transform: translate3d(5%, 3%, 0) scale(1.1);\n   }\n   100% {\n     transform: translate3d(-3%, 5%, 0) scale(1.04);\n   }\n }\n \n button, input, select { font: inherit; }\n \n button, select, input {\n   transition: border-color 160ms ease, background-color 160ms ease, color 160ms ease,\n     box-shadow 160ms ease, transform 160ms ease;\n }\n \n button:focus-visible, select:focus-visible, input:focus-visible { outline: none; }\n a:focus-visible, main ul > li.mb-3 > button:focus-visible,\n nav button:focus-visible, aside > button:focus-visible,\n .flex.flex-wrap.gap-2 > button:focus-visible {\n   outline: 2px solid var(--primary);\n   outline-offset: -2px;\n }\n \n .min-h-screen {\n   position: relative;\n   isolation: isolate;\n   background: transparent;\n }\n \n .min-h-screen::before {\n   position: fixed;\n   z-index: -1;\n   inset: 0;\n   content: \"\";\n   pointer-events: none;\n   background:\n     linear-gradient(rgba(164, 125, 171, 0.05) 1px, transparent 1px),\n     linear-gradient(90deg, rgba(164, 125, 171, 0.05) 1px, transparent 1px);\n   background-size: 32px 32px;\n   mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.75), transparent 72%);\n }\n \n /* Floating navbar (position comes from the classes in Navbar.jsx) */\n #home.min-h-screen {\n   padding-top: 0;\n }\n \n header.sticky {\n   top: 0;\n   width: 100%;\n   padding-right: 0;\n   padding-left: 0;\n }\n \n header > nav {\n   display: flex;\n   align-items: center;\n   gap: 1.5rem;\n   width: 100%;\n   max-width: none;\n   min-height: 58px;\n   border-width: 1px 0;\n   border-style: solid;\n   border-color: rgba(164, 125, 171, 0.22);\n   border-radius: 0;\n   background:\n     linear-gradient(180deg, rgba(255, 255, 255, 0.96), rgba(248, 244, 249, 0.92));\n   box-shadow:\n     0 10px 24px rgba(92, 55, 102, 0.09),\n     0 3px 8px rgba(28, 41, 57, 0.045),\n     inset 0 1px 0 rgba(255, 255, 255, 0.96);\n   padding: 0.55rem clamp(1rem, 3vw, 2.5rem);\n   backdrop-filter: blur(16px) saturate(120%);\n   -webkit-backdrop-filter: blur(16px) saturate(120%);\n }\n \n .brand {\n   font-family: Montserrat, system-ui, sans-serif;\n   font-size: 1.5rem;\n   font-weight: 800;\n   text-transform: none;\n   letter-spacing: 0.01em;\n   color: var(--color-brand);\n   white-space: nowrap;\n }\n \n header > nav ul {\n   margin: 0;\n   padding: 0;\n   list-style: none;\n   display: flex;\n   align-items: center;\n   gap: 1.25rem;\n }\n \n header > nav ul a {\n   display: inline-flex;\n   align-items: center;\n   padding: 0;\n   border: none;\n   background: transparent;\n   box-shadow: none;\n   text-decoration: none;\n   transition: color 160ms ease, opacity 160ms ease;\n }\n \n header > nav ul a:hover {\n   color: var(--primary-hover);\n   opacity: 0.75;\n }\n \n @media (max-width: 480px) {\n   header > nav {\n     min-height: 54px;\n     border-radius: 0;\n     padding: 0.5rem 0.75rem;\n   }\n \n   .brand {\n",
+                "isText": true,
+                "mimeType": "text/plain"
+              }
+            ],
+            "isError": false
+          },
+          "isAttachedToThinking": false
+        },
+        {
+          "kind": "toolInvocationSerialized",
+          "toolCallId": "call_2bd8b600388245f1a934c6e70298fc88",
+          "toolId": "view",
+          "source": {
+            "type": "internal",
+            "label": "Built-In"
+          },
+          "invocationMessage": {
+            "value": "Read [](file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/tests/test_search.py)",
+            "isTrusted": false,
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false
+          },
+          "pastTenseMessage": {
+            "value": "Read [](file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/tests/test_search.py)",
+            "isTrusted": false,
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false
+          },
+          "isConfirmed": {
+            "type": 1
+          },
+          "isComplete": true,
+          "summary": {
+            "kind": "read",
+            "resources": [
+              {
+                "uri": {
+                  "$mid": 1,
+                  "path": "/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/tests/test_search.py",
+                  "scheme": "file"
+                }
+              }
+            ]
+          },
+          "resultDetails": {
+            "input": "{\n  \"path\": \"C:\\\\Users\\\\Hp\\\\OneDrive\\\\Desktop\\\\FileSure_Project\\\\backend\\\\tests\\\\test_search.py\"\n}",
+            "inputLanguage": "json",
+            "output": [
+              {
+                "type": "embed",
+                "value": "\ndiff --git a/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/tests/test_search.py b/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/tests/test_search.py\nindex 0000000..0000000 100644\n--- a/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/tests/test_search.py\n+++ b/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/tests/test_search.py\n@@ -1,38 +1,38 @@\n import pytest\n \n from app.data import load, normalize\n from app.search import search\n \n HEADER = \"company_number,name,old_name,state,incorporated,status,paid_up_capital_inr\\n\"\n ROW = \"U63241UP2023PTC100000,Reliance Digital Pvt. Ltd.,Sharma Traders,Uttar Pradesh,x,Active,5000000\\n\"\n \n \n def make(tmp_path, body):\n     path = tmp_path / \"c.csv\"\n     path.write_text(HEADER + body)\n     return load(path)\n \n \n def test_normalize():\n     assert normalize(\"Reliance Digital Private Limited\") == \"reliance digital\"\n \n \n def test_load_public_limited_company_number(tmp_path):\n     companies = make(tmp_path, ROW.replace(\"PTC\", \"PLC\"))\n     assert companies[0][\"company_number\"] == \"U63241UP2023PLC100000\"\n \n \n @pytest.mark.parametrize(\"query\", [\"reliance digital\", \"reliancedigital\", \"relaince\", \"sharma\"])\n def test_name_search(tmp_path, query):\n     assert search(make(tmp_path, ROW), name=query)[\"total\"] == 1\n \n \n def test_partial_number(tmp_path):\n     assert search(make(tmp_path, ROW), number=\"up2023\")[\"total\"] == 1\n \n \n @pytest.mark.parametrize(\"body\", [\"\", ROW + ROW])\n def test_invalid_csv(tmp_path, body):\n     with pytest.raises(ValueError):\n         make(tmp_path, body)\n \n",
+                "isText": true,
+                "mimeType": "text/plain"
+              }
+            ],
+            "isError": false
+          },
+          "isAttachedToThinking": false
+        },
+        {
+          "kind": "toolInvocationSerialized",
+          "toolCallId": "call_8b750058d9844f57bccd68cfa4580903",
+          "toolId": "view",
+          "source": {
+            "type": "internal",
+            "label": "Built-In"
+          },
+          "invocationMessage": {
+            "value": "Read [](file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/app/data.py), lines 55 to 110",
+            "isTrusted": false,
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false
+          },
+          "pastTenseMessage": {
+            "value": "Read [](file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/app/data.py), lines 55 to 110",
+            "isTrusted": false,
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false
+          },
+          "isConfirmed": {
+            "type": 1
+          },
+          "isComplete": true,
+          "summary": {
+            "kind": "read",
+            "resources": [
+              {
+                "uri": {
+                  "$mid": 1,
+                  "path": "/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/app/data.py",
+                  "scheme": "file"
+                }
+              }
+            ]
+          },
+          "resultDetails": {
+            "input": "{\n  \"path\": \"C:\\\\Users\\\\Hp\\\\OneDrive\\\\Desktop\\\\FileSure_Project\\\\backend\\\\app\\\\data.py\",\n  \"view_range\": [\n    55,\n    110\n  ]\n}",
+            "inputLanguage": "json",
+            "output": [
+              {
+                "type": "embed",
+                "value": "\ndiff --git a/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/app/data.py b/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/app/data.py\nindex 0000000..0000000 100644\n--- a/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/app/data.py\n+++ b/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/app/data.py\n@@ -55,56 +55,56 @@\n             problems.append(f\"unknown status '{r['status']}'\")\n         if not (capital.isdecimal() and int(capital) <= MAX_CAPITAL):\n             problems.append(\"bad capital\")\n         seen.add(number)\n         if problems:\n             errors.append(f\"line {line}: {', '.join(problems)}\")\n             continue\n         companies.append({\n             \"company_number\": number, \"name\": r[\"name\"], \"old_name\": r[\"old_name\"],\n             \"state\": state, \"status\": status, \"paid_up_capital_inr\": int(capital),\n             \"_name\": normalize(r[\"name\"]), \"_old\": normalize(r[\"old_name\"]),\n         })\n     if errors:\n         raise ValueError(\"Invalid CSV:\\n\" + \"\\n\".join(errors[:20]))\n     return companies\n \n",
+                "isText": true,
+                "mimeType": "text/plain"
+              }
+            ],
+            "isError": false
+          },
+          "isAttachedToThinking": false
+        },
+        {
+          "kind": "thinking",
+          "id": "8b1caabb-642a-4c0d-b634-2cfd7e2c687a",
+          "value": "**Checking CSV data issues**\n\nI see that the data doesn't include the \"incorporated\" field, even though it's supposed to be in the CSV. The user wants to filter by company details, so I need to design a filter based on a date range. I think I should add \"From\" and \"To\" date inputs, but I need to make sure that the backend validates the incorporated dates. I’ll inspect the CSV's first lines to verify its contents and check that all date formats are consistent for proper parsing.",
+          "reasoningTimingSource": "provider",
+          "reasoningStartedAt": 1798221557270,
+          "reasoningDurationMs": 1495,
+          "generatedTitle": "Checking CSV data issues"
+        },
+        {
+          "kind": "toolInvocationSerialized",
+          "toolCallId": "call_83e51377bbc94c418184d79f08b6a911",
+          "toolId": "powershell",
+          "source": {
+            "type": "internal",
+            "label": "Built-In"
+          },
+          "invocationMessage": {
+            "value": "Running `Get-Content backend\\data\\companies.csv -TotalCount 8`",
+            "isTrusted": false,
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false
+          },
+          "isConfirmed": {
+            "type": 1
+          },
+          "isComplete": true,
+          "summary": {
+            "kind": "command"
+          },
+          "toolSpecificData": {
+            "kind": "terminal",
+            "commandLine": {
+              "original": "Get-Content backend\\data\\companies.csv -TotalCount 8"
+            },
+            "editable": false,
+            "intention": "Inspect company incorporation date format",
+            "language": "powershell",
+            "terminalCommandOutput": {
+              "text": "company_number,name,old_name,state,incorporated,status,paid_up_capital_inr\r\nU63241UP2023PTC100000,Chandika Textiles Private Limited,,Uttar Pradesh,2023-07-22,Strike Off,14200000\r\nU26441RJ1988PLC100137,Bluepeak Infra India Limited,,Rajasthan,1988-03-18,Active,1500000\r\nU63583TN2003PTC100274,Kaveriya Trading India Private Limited,,Tamil Nadu,2003-11-25,Strike Off,10200000\r\nU91543WB1991PTC100411,Quillon Agro India Private Limited,Everline Foods Pvt Ltd,West Bengal,1991-10-04,Active,47400000\r\nU77625KA1992PTC100548,Parvatiya Trading Private Limited,,Karnataka,1992-08-08,Active,46700000\r\nU16488TG1997PTC100685,Manthan Logistics Private Limited,Harbourly Electricals Private Limited,Telangana,1997-10-23,Active,42900000\r\nU17981RJ2009PTC100822,Sahyadriya Healthcare Private Limited,,Rajasthan,2009-04-28,Amalgamated,34000000\r\n"
+            },
+            "terminalCommandState": {
+              "exitCode": 0
+            }
+          },
+          "isAttachedToThinking": false
+        },
+        {
+          "kind": "toolInvocationSerialized",
+          "toolCallId": "call_71d4698b1c6a4e13b97230b4f029bb24",
+          "toolId": "view",
+          "source": {
+            "type": "internal",
+            "label": "Built-In"
+          },
+          "invocationMessage": {
+            "value": "Read [](file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/SearchBar.jsx)",
+            "isTrusted": false,
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false
+          },
+          "pastTenseMessage": {
+            "value": "Read [](file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/SearchBar.jsx)",
+            "isTrusted": false,
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false
+          },
+          "isConfirmed": {
+            "type": 1
+          },
+          "isComplete": true,
+          "summary": {
+            "kind": "read",
+            "resources": [
+              {
+                "uri": {
+                  "$mid": 1,
+                  "path": "/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/SearchBar.jsx",
+                  "scheme": "file"
+                }
+              }
+            ]
+          },
+          "resultDetails": {
+            "input": "{\n  \"path\": \"C:\\\\Users\\\\Hp\\\\OneDrive\\\\Desktop\\\\FileSure_Project\\\\frontend\\\\src\\\\components\\\\SearchBar.jsx\"\n}",
+            "inputLanguage": "json",
+            "output": [
+              {
+                "type": "embed",
+                "value": "\ndiff --git a/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/SearchBar.jsx b/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/SearchBar.jsx\nindex 0000000..0000000 100644\n--- a/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/SearchBar.jsx\n+++ b/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/SearchBar.jsx\n@@ -1,13 +1,13 @@\n import TextInput from \"./TextInput.jsx\";\n \n export default function SearchBar({ filters, update }) {\n   return (\n     <div className=\"mx-auto grid max-w-6xl gap-3 px-4 pt-8 pb-2 sm:grid-cols-[2fr_1fr]\">\n       <TextInput label=\"Company name\" placeholder=\"Current or previous name\" maxLength={200}\n         value={filters.name} onChange={(name) => update({ name })} />\n       <TextInput label=\"Company number\" placeholder=\"U63241UP2023PTC100000\" maxLength={21}\n         value={filters.company_number} onChange={(company_number) => update({ company_number })} />\n     </div>\n   );\n }\n \n",
+                "isText": true,
+                "mimeType": "text/plain"
+              }
+            ],
+            "isError": false
+          },
+          "isAttachedToThinking": false
+        },
+        {
+          "kind": "toolInvocationSerialized",
+          "toolCallId": "call_410f5816a81c4b2d868adc53d88885c5",
+          "toolId": "view",
+          "source": {
+            "type": "internal",
+            "label": "Built-In"
+          },
+          "invocationMessage": {
+            "value": "Read [](file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/utils.js)",
+            "isTrusted": false,
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false
+          },
+          "pastTenseMessage": {
+            "value": "Read [](file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/utils.js)",
+            "isTrusted": false,
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false
+          },
+          "isConfirmed": {
+            "type": 1
+          },
+          "isComplete": true,
+          "summary": {
+            "kind": "read",
+            "resources": [
+              {
+                "uri": {
+                  "$mid": 1,
+                  "path": "/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/utils.js",
+                  "scheme": "file"
+                }
+              }
+            ]
+          },
+          "resultDetails": {
+            "input": "{\n  \"path\": \"C:\\\\Users\\\\Hp\\\\OneDrive\\\\Desktop\\\\FileSure_Project\\\\frontend\\\\src\\\\utils.js\"\n}",
+            "inputLanguage": "json",
+            "output": [
+              {
+                "type": "embed",
+                "value": "\ndiff --git a/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/utils.js b/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/utils.js\nindex 0000000..0000000 100644\n--- a/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/utils.js\n+++ b/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/utils.js\n@@ -1,10 +1,10 @@\n export const STATUSES = [\"Active\", \"Under Liquidation\", \"Amalgamated\", \"Strike Off\"];\n export const STATES = \"Andhra Pradesh|Arunachal Pradesh|Assam|Bihar|Chhattisgarh|Goa|Gujarat|Haryana|Himachal Pradesh|Jharkhand|Karnataka|Kerala|Madhya Pradesh|Maharashtra|Manipur|Meghalaya|Mizoram|Nagaland|Odisha|Punjab|Rajasthan|Sikkim|Tamil Nadu|Telangana|Tripura|Uttar Pradesh|Uttarakhand|West Bengal|Andaman and Nicobar Islands|Chandigarh|Dadra and Nagar Haveli and Daman and Diu|Delhi|Jammu and Kashmir|Ladakh|Lakshadweep|Puducherry\".split(\"|\");\n export const CAPITAL_STEPS = [0, 1e5, 5e5, 1e6, 2.5e6, 5e6, 1e7, 2.5e7, 5e7, 1e8];\n \n export function formatCapital(v) {\n   if (v >= 1e7) return `₹${+(v / 1e7).toFixed(2)} Cr`;\n   if (v >= 1e5) return `₹${+(v / 1e5).toFixed(2)} L`;\n   return `₹${v.toLocaleString(\"en-IN\")}`;\n }\n \n",
+                "isText": true,
+                "mimeType": "text/plain"
+              }
+            ],
+            "isError": false
+          },
+          "isAttachedToThinking": false
+        },
+        {
+          "kind": "toolInvocationSerialized",
+          "toolCallId": "call_a97627914e6f4e13af31c90851b04a85",
+          "toolId": "view",
+          "source": {
+            "type": "internal",
+            "label": "Built-In"
+          },
+          "invocationMessage": {
+            "value": "Read [](file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/tests/test_api.py)",
+            "isTrusted": false,
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false
+          },
+          "pastTenseMessage": {
+            "value": "Read [](file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/tests/test_api.py)",
+            "isTrusted": false,
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false
+          },
+          "isConfirmed": {
+            "type": 1
+          },
+          "isComplete": true,
+          "summary": {
+            "kind": "failed"
+          },
+          "resultDetails": {
+            "input": "{\n  \"path\": \"C:\\\\Users\\\\Hp\\\\OneDrive\\\\Desktop\\\\FileSure_Project\\\\backend\\\\tests\\\\test_api.py\"\n}",
+            "inputLanguage": "json",
+            "output": [
+              {
+                "type": "embed",
+                "value": "Path does not exist",
+                "isText": true,
+                "mimeType": "text/plain"
+              }
+            ],
+            "isError": true
+          },
+          "resultError": "Path does not exist",
+          "isAttachedToThinking": false
+        },
+        {
+          "kind": "toolInvocationSerialized",
+          "toolCallId": "call_6fdec6abde2c4b4f8ac7ea1424158812",
+          "toolId": "rg",
+          "source": {
+            "type": "internal",
+            "label": "Built-In"
+          },
+          "invocationMessage": {
+            "value": "Search for `incorporated|CSV_PATH|companies`",
+            "isTrusted": false,
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false
+          },
+          "pastTenseMessage": {
+            "value": "Search for `incorporated|CSV_PATH|companies`",
+            "isTrusted": false,
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false
+          },
+          "isConfirmed": {
+            "type": 1
+          },
+          "isComplete": true,
+          "summary": {
+            "kind": "search",
+            "queries": [
+              "incorporated|CSV_PATH|companies"
+            ],
+            "searchKind": "text"
+          },
+          "toolSpecificData": {
+            "kind": "search"
+          },
+          "isAttachedToThinking": false
+        },
+        {
+          "kind": "thinking",
+          "id": "c6de10cb-1829-4a01-a7fe-d3f7d79e2577",
+          "value": "**Formatting date displays**\n\nI'm considering how to format dates correctly, maybe using ISO format with `Intl.DateTime` for a localized display. To ensure safety with local parsing, I might use `split` and `Date.UTC`. The ideal format for c.incorporated would be YYYY-MM-DD. A helpful approach would be creating a date helper that utilizes `new Date(c.incorporated + \"T00:00:00\").toLocaleDateString`, which should be timezone safe. While basic `Intl.DateTimeFormat` could be an option, displaying ISO dates seems clearer.",
+          "reasoningTimingSource": "provider"
+        },
+        {
+          "kind": "thinking",
+          "id": "2a2d96e2-9540-4421-ac81-8da938d8463c",
+          "value": "\n\n**Planning backend tests**\n\nI see that the backend isn't currently including the date, which is an important detail. I need to implement tests to address this issue. My next step should be to review the dependencies and configurations, along with checking the list of backend tests in the pyproject file. This way, I can ensure everything is set up correctly to handle the date inclusion in the backend. Let's get to it!",
+          "reasoningTimingSource": "provider"
+        },
+        {
+          "kind": "toolInvocationSerialized",
+          "toolCallId": "call_ab170a15650f47e78bb8a9778e432889",
+          "toolId": "view",
+          "source": {
+            "type": "internal",
+            "label": "Built-In"
+          },
+          "invocationMessage": {
+            "value": "Read [](file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/requirements.txt)",
+            "isTrusted": false,
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false
+          },
+          "pastTenseMessage": {
+            "value": "Read [](file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/requirements.txt)",
+            "isTrusted": false,
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false
+          },
+          "isConfirmed": {
+            "type": 1
+          },
+          "isComplete": true,
+          "summary": {
+            "kind": "read",
+            "resources": [
+              {
+                "uri": {
+                  "$mid": 1,
+                  "path": "/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/requirements.txt",
+                  "scheme": "file"
+                }
+              }
+            ]
+          },
+          "resultDetails": {
+            "input": "{\n  \"path\": \"C:\\\\Users\\\\Hp\\\\OneDrive\\\\Desktop\\\\FileSure_Project\\\\backend\\\\requirements.txt\"\n}",
+            "inputLanguage": "json",
+            "output": [
+              {
+                "type": "embed",
+                "value": "\ndiff --git a/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/requirements.txt b/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/requirements.txt\nindex 0000000..0000000 100644\n--- a/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/requirements.txt\n+++ b/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/requirements.txt\n@@ -1,4 +1,4 @@\n fastapi\n uvicorn\n rapidfuzz\n \n",
+                "isText": true,
+                "mimeType": "text/plain"
+              }
+            ],
+            "isError": false
+          },
+          "isAttachedToThinking": false
+        },
+        {
+          "kind": "toolInvocationSerialized",
+          "toolCallId": "call_6909e836340842989d59e3d20f4d6fc1",
+          "toolId": "view",
+          "source": {
+            "type": "internal",
+            "label": "Built-In"
+          },
+          "invocationMessage": {
+            "value": "Read [](file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/StateSelect.jsx)",
+            "isTrusted": false,
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false
+          },
+          "pastTenseMessage": {
+            "value": "Read [](file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/StateSelect.jsx)",
+            "isTrusted": false,
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false
+          },
+          "isConfirmed": {
+            "type": 1
+          },
+          "isComplete": true,
+          "summary": {
+            "kind": "read",
+            "resources": [
+              {
+                "uri": {
+                  "$mid": 1,
+                  "path": "/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/StateSelect.jsx",
+                  "scheme": "file"
+                }
+              }
+            ]
+          },
+          "resultDetails": {
+            "input": "{\n  \"path\": \"C:\\\\Users\\\\Hp\\\\OneDrive\\\\Desktop\\\\FileSure_Project\\\\frontend\\\\src\\\\components\\\\StateSelect.jsx\"\n}",
+            "inputLanguage": "json",
+            "output": [
+              {
+                "type": "embed",
+                "value": "\ndiff --git a/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/StateSelect.jsx b/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/StateSelect.jsx\nindex 0000000..0000000 100644\n--- a/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/StateSelect.jsx\n+++ b/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/StateSelect.jsx\n@@ -1,23 +1,23 @@\n import { useEffect, useState } from \"react\";\n import { STATES } from \"../utils.js\";\n \n export default function StateSelect({ value, onChange }) {\n   const [text, setText] = useState(value);\n   useEffect(() => setText(value), [value]);\n \n   const handle = (next) => {\n     setText(next);\n     const match = STATES.find((s) => s.toLowerCase() === next.toLowerCase()) || \"\";\n     if (match !== value) onChange(match);\n   };\n \n   return (\n     <label className=\"block\">\n       <span className=\"mb-1 block text-sm font-medium\">State or UT</span>\n       <input className=\"field\" list=\"states\" placeholder=\"Start typing\" value={text}\n         onChange={(e) => handle(e.target.value)} />\n       <datalist id=\"states\">{STATES.map((s) => <option key={s} value={s} />)}</datalist>\n     </label>\n   );\n }\n \n",
+                "isText": true,
+                "mimeType": "text/plain"
+              }
+            ],
+            "isError": false
+          },
+          "isAttachedToThinking": false
+        },
+        {
+          "kind": "toolInvocationSerialized",
+          "toolCallId": "call_646b663df69d48438830e4b2c60e0c1a",
+          "toolId": "view",
+          "source": {
+            "type": "internal",
+            "label": "Built-In"
+          },
+          "invocationMessage": {
+            "value": "Read [](file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/TextInput.jsx)",
+            "isTrusted": false,
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false
+          },
+          "pastTenseMessage": {
+            "value": "Read [](file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/TextInput.jsx)",
+            "isTrusted": false,
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false
+          },
+          "isConfirmed": {
+            "type": 1
+          },
+          "isComplete": true,
+          "summary": {
+            "kind": "read",
+            "resources": [
+              {
+                "uri": {
+                  "$mid": 1,
+                  "path": "/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/TextInput.jsx",
+                  "scheme": "file"
+                }
+              }
+            ]
+          },
+          "resultDetails": {
+            "input": "{\n  \"path\": \"C:\\\\Users\\\\Hp\\\\OneDrive\\\\Desktop\\\\FileSure_Project\\\\frontend\\\\src\\\\components\\\\TextInput.jsx\"\n}",
+            "inputLanguage": "json",
+            "output": [
+              {
+                "type": "embed",
+                "value": "\ndiff --git a/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/TextInput.jsx b/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/TextInput.jsx\nindex 0000000..0000000 100644\n--- a/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/TextInput.jsx\n+++ b/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/TextInput.jsx\n@@ -1,9 +1,9 @@\n export default function TextInput({ label, value, onChange, ...props }) {\n   return (\n     <label className=\"block\">\n       <span className=\"mb-1 block pl-4 text-sm font-medium\">{label}</span>\n       <input className=\"search-field\" value={value} onChange={(e) => onChange(e.target.value)} {...props} />\n     </label>\n   );\n }\n \n",
+                "isText": true,
+                "mimeType": "text/plain"
+              }
+            ],
+            "isError": false
+          },
+          "isAttachedToThinking": false
+        },
+        {
+          "kind": "toolInvocationSerialized",
+          "toolCallId": "call_b8d6fe41f7ff44ed8283ca9ac9213af6",
+          "toolId": "glob",
+          "source": {
+            "type": "internal",
+            "label": "Built-In"
+          },
+          "invocationMessage": {
+            "value": "Find files matching `backend/**/*`",
+            "isTrusted": false,
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false
+          },
+          "pastTenseMessage": {
+            "value": "Find files matching `backend/**/*`",
+            "isTrusted": false,
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false
+          },
+          "isConfirmed": {
+            "type": 1
+          },
+          "isComplete": true,
+          "summary": {
+            "kind": "search",
+            "queries": [
+              "backend/**/*"
+            ],
+            "searchKind": "files"
+          },
+          "toolSpecificData": {
+            "kind": "search"
+          },
+          "isAttachedToThinking": false
+        },
+        {
+          "kind": "toolInvocationSerialized",
+          "toolCallId": "call_ae8aa093a75849af977965dbb7a15e65",
+          "toolId": "rg",
+          "source": {
+            "type": "internal",
+            "label": "Built-In"
+          },
+          "invocationMessage": {
+            "value": "Search for `\\.field|\\.search-field`",
+            "isTrusted": false,
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false
+          },
+          "pastTenseMessage": {
+            "value": "Search for `\\.field|\\.search-field`",
+            "isTrusted": false,
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false
+          },
+          "isConfirmed": {
+            "type": 1
+          },
+          "isComplete": true,
+          "summary": {
+            "kind": "search",
+            "queries": [
+              "\\.field|\\.search-field"
+            ],
+            "searchKind": "text"
+          },
+          "toolSpecificData": {
+            "kind": "search"
+          },
+          "isAttachedToThinking": false
+        },
+        {
+          "kind": "toolInvocationSerialized",
+          "toolCallId": "custom_call_eab7a72db58e43489d9fdd8b98a58917",
+          "toolId": "apply_patch",
+          "source": {
+            "type": "internal",
+            "label": "Built-In"
+          },
+          "invocationMessage": {
+            "value": "Edit [](file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/app/data.py), [](file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/app/search.py), [](file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/app/main.py), [](file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/tests/test_search.py), [](file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/App.jsx), [](file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/Sidebar.jsx), [](file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/FilterChips.jsx), [](file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/CompanyCard.jsx)",
+            "isTrusted": false,
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false
+          },
+          "pastTenseMessage": {
+            "value": "Edit [](file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/app/data.py), [](file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/app/search.py), [](file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/app/main.py), [](file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/tests/test_search.py), [](file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/App.jsx), [](file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/Sidebar.jsx), [](file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/FilterChips.jsx), [](file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/CompanyCard.jsx)",
+            "isTrusted": false,
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false
+          },
+          "isConfirmed": {
+            "type": 1
+          },
+          "isComplete": true,
+          "presentation": "hidden",
+          "summary": {
+            "kind": "edit",
+            "resources": [
+              {
+                "uri": {
+                  "$mid": 1,
+                  "external": "file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/app/data.py",
+                  "path": "/c:/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/app/data.py",
+                  "scheme": "file"
+                }
+              },
+              {
+                "uri": {
+                  "$mid": 1,
+                  "external": "file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/app/search.py",
+                  "path": "/c:/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/app/search.py",
+                  "scheme": "file"
+                }
+              },
+              {
+                "uri": {
+                  "$mid": 1,
+                  "external": "file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/app/main.py",
+                  "path": "/c:/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/app/main.py",
+                  "scheme": "file"
+                }
+              },
+              {
+                "uri": {
+                  "$mid": 1,
+                  "external": "file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/tests/test_search.py",
+                  "path": "/c:/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/tests/test_search.py",
+                  "scheme": "file"
+                }
+              },
+              {
+                "uri": {
+                  "$mid": 1,
+                  "external": "file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/App.jsx",
+                  "path": "/c:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/App.jsx",
+                  "scheme": "file"
+                }
+              },
+              {
+                "uri": {
+                  "$mid": 1,
+                  "external": "file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/Sidebar.jsx",
+                  "path": "/c:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/Sidebar.jsx",
+                  "scheme": "file"
+                }
+              },
+              {
+                "uri": {
+                  "$mid": 1,
+                  "external": "file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/FilterChips.jsx",
+                  "path": "/c:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/FilterChips.jsx",
+                  "scheme": "file"
+                }
+              },
+              {
+                "uri": {
+                  "$mid": 1,
+                  "external": "file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/CompanyCard.jsx",
+                  "path": "/c:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/CompanyCard.jsx",
+                  "scheme": "file"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "kind": "externalEdit",
+          "uri": {
+            "$mid": 1,
+            "fsPath": "c:\\Users\\Hp\\OneDrive\\Desktop\\FileSure_Project\\backend\\app\\data.py",
+            "_sep": 1,
+            "external": "file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/app/data.py",
+            "path": "/c:/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/app/data.py",
+            "scheme": "file"
+          },
+          "editKind": "edit",
+          "beforeContentUri": {
+            "$mid": 1,
+            "path": "/c:/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/app/data.py",
+            "scheme": "vscode-agent-host",
+            "authority": "local",
+            "query": "_ah=eyJzY2hlbWUiOiJzZXNzaW9uLWRiIiwicXVlcnkiOiJ7XCJzZXNzaW9uVXJpXCI6XCJhaHAtc2Vzc2lvbjovZTUwM2Q4NzMtMTc4Yi00MTUzLWJkOWItMDgzMDQ3NGFjMWIyXCIsXCJ0b29sQ2FsbElkXCI6XCJjdXN0b21fY2FsbF9lYWI3YTcyZGI1OGU0MzQ4OWQ5ZmRkOGI5OGE1ODkxN1wiLFwiZmlsZVBhdGhcIjpcImM6XFxcXFVzZXJzXFxcXEhwXFxcXE9uZURyaXZlXFxcXERlc2t0b3BcXFxcRmlsZVN1cmVfUHJvamVjdFxcXFxiYWNrZW5kXFxcXGFwcFxcXFxkYXRhLnB5XCIsXCJwYXJ0XCI6XCJiZWZvcmVcIn0iLCJjb250ZW50UmVmIjp0cnVlLCJmaWxlVXJpIjoiZmlsZTovLy9jJTNBL1VzZXJzL0hwL09uZURyaXZlL0Rlc2t0b3AvRmlsZVN1cmVfUHJvamVjdC9iYWNrZW5kL2FwcC9kYXRhLnB5In0"
+          },
+          "afterContentUri": {
+            "$mid": 1,
+            "path": "/c:/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/app/data.py",
+            "scheme": "vscode-agent-host",
+            "authority": "local",
+            "query": "_ah=eyJzY2hlbWUiOiJzZXNzaW9uLWRiIiwicXVlcnkiOiJ7XCJzZXNzaW9uVXJpXCI6XCJhaHAtc2Vzc2lvbjovZTUwM2Q4NzMtMTc4Yi00MTUzLWJkOWItMDgzMDQ3NGFjMWIyXCIsXCJ0b29sQ2FsbElkXCI6XCJjdXN0b21fY2FsbF9lYWI3YTcyZGI1OGU0MzQ4OWQ5ZmRkOGI5OGE1ODkxN1wiLFwiZmlsZVBhdGhcIjpcImM6XFxcXFVzZXJzXFxcXEhwXFxcXE9uZURyaXZlXFxcXERlc2t0b3BcXFxcRmlsZVN1cmVfUHJvamVjdFxcXFxiYWNrZW5kXFxcXGFwcFxcXFxkYXRhLnB5XCIsXCJwYXJ0XCI6XCJhZnRlclwifSIsImNvbnRlbnRSZWYiOnRydWUsImZpbGVVcmkiOiJmaWxlOi8vL2MlM0EvVXNlcnMvSHAvT25lRHJpdmUvRGVza3RvcC9GaWxlU3VyZV9Qcm9qZWN0L2JhY2tlbmQvYXBwL2RhdGEucHkifQ"
+          },
+          "diff": {
+            "added": 8,
+            "removed": 1
+          },
+          "undoStopId": "custom_call_eab7a72db58e43489d9fdd8b98a58917"
+        },
+        {
+          "kind": "externalEdit",
+          "uri": {
+            "$mid": 1,
+            "fsPath": "c:\\Users\\Hp\\OneDrive\\Desktop\\FileSure_Project\\backend\\app\\search.py",
+            "_sep": 1,
+            "external": "file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/app/search.py",
+            "path": "/c:/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/app/search.py",
+            "scheme": "file"
+          },
+          "editKind": "edit",
+          "beforeContentUri": {
+            "$mid": 1,
+            "path": "/c:/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/app/search.py",
+            "scheme": "vscode-agent-host",
+            "authority": "local",
+            "query": "_ah=eyJzY2hlbWUiOiJzZXNzaW9uLWRiIiwicXVlcnkiOiJ7XCJzZXNzaW9uVXJpXCI6XCJhaHAtc2Vzc2lvbjovZTUwM2Q4NzMtMTc4Yi00MTUzLWJkOWItMDgzMDQ3NGFjMWIyXCIsXCJ0b29sQ2FsbElkXCI6XCJjdXN0b21fY2FsbF9lYWI3YTcyZGI1OGU0MzQ4OWQ5ZmRkOGI5OGE1ODkxN1wiLFwiZmlsZVBhdGhcIjpcImM6XFxcXFVzZXJzXFxcXEhwXFxcXE9uZURyaXZlXFxcXERlc2t0b3BcXFxcRmlsZVN1cmVfUHJvamVjdFxcXFxiYWNrZW5kXFxcXGFwcFxcXFxzZWFyY2gucHlcIixcInBhcnRcIjpcImJlZm9yZVwifSIsImNvbnRlbnRSZWYiOnRydWUsImZpbGVVcmkiOiJmaWxlOi8vL2MlM0EvVXNlcnMvSHAvT25lRHJpdmUvRGVza3RvcC9GaWxlU3VyZV9Qcm9qZWN0L2JhY2tlbmQvYXBwL3NlYXJjaC5weSJ9"
+          },
+          "afterContentUri": {
+            "$mid": 1,
+            "path": "/c:/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/app/search.py",
+            "scheme": "vscode-agent-host",
+            "authority": "local",
+            "query": "_ah=eyJzY2hlbWUiOiJzZXNzaW9uLWRiIiwicXVlcnkiOiJ7XCJzZXNzaW9uVXJpXCI6XCJhaHAtc2Vzc2lvbjovZTUwM2Q4NzMtMTc4Yi00MTUzLWJkOWItMDgzMDQ3NGFjMWIyXCIsXCJ0b29sQ2FsbElkXCI6XCJjdXN0b21fY2FsbF9lYWI3YTcyZGI1OGU0MzQ4OWQ5ZmRkOGI5OGE1ODkxN1wiLFwiZmlsZVBhdGhcIjpcImM6XFxcXFVzZXJzXFxcXEhwXFxcXE9uZURyaXZlXFxcXERlc2t0b3BcXFxcRmlsZVN1cmVfUHJvamVjdFxcXFxiYWNrZW5kXFxcXGFwcFxcXFxzZWFyY2gucHlcIixcInBhcnRcIjpcImFmdGVyXCJ9IiwiY29udGVudFJlZiI6dHJ1ZSwiZmlsZVVyaSI6ImZpbGU6Ly8vYyUzQS9Vc2Vycy9IcC9PbmVEcml2ZS9EZXNrdG9wL0ZpbGVTdXJlX1Byb2plY3QvYmFja2VuZC9hcHAvc2VhcmNoLnB5In0"
+          },
+          "diff": {
+            "added": 6,
+            "removed": 1
+          },
+          "undoStopId": "custom_call_eab7a72db58e43489d9fdd8b98a58917"
+        },
+        {
+          "kind": "externalEdit",
+          "uri": {
+            "$mid": 1,
+            "fsPath": "c:\\Users\\Hp\\OneDrive\\Desktop\\FileSure_Project\\backend\\app\\main.py",
+            "_sep": 1,
+            "external": "file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/app/main.py",
+            "path": "/c:/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/app/main.py",
+            "scheme": "file"
+          },
+          "editKind": "edit",
+          "beforeContentUri": {
+            "$mid": 1,
+            "path": "/c:/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/app/main.py",
+            "scheme": "vscode-agent-host",
+            "authority": "local",
+            "query": "_ah=eyJzY2hlbWUiOiJzZXNzaW9uLWRiIiwicXVlcnkiOiJ7XCJzZXNzaW9uVXJpXCI6XCJhaHAtc2Vzc2lvbjovZTUwM2Q4NzMtMTc4Yi00MTUzLWJkOWItMDgzMDQ3NGFjMWIyXCIsXCJ0b29sQ2FsbElkXCI6XCJjdXN0b21fY2FsbF9lYWI3YTcyZGI1OGU0MzQ4OWQ5ZmRkOGI5OGE1ODkxN1wiLFwiZmlsZVBhdGhcIjpcImM6XFxcXFVzZXJzXFxcXEhwXFxcXE9uZURyaXZlXFxcXERlc2t0b3BcXFxcRmlsZVN1cmVfUHJvamVjdFxcXFxiYWNrZW5kXFxcXGFwcFxcXFxtYWluLnB5XCIsXCJwYXJ0XCI6XCJiZWZvcmVcIn0iLCJjb250ZW50UmVmIjp0cnVlLCJmaWxlVXJpIjoiZmlsZTovLy9jJTNBL1VzZXJzL0hwL09uZURyaXZlL0Rlc2t0b3AvRmlsZVN1cmVfUHJvamVjdC9iYWNrZW5kL2FwcC9tYWluLnB5In0"
+          },
+          "afterContentUri": {
+            "$mid": 1,
+            "path": "/c:/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/app/main.py",
+            "scheme": "vscode-agent-host",
+            "authority": "local",
+            "query": "_ah=eyJzY2hlbWUiOiJzZXNzaW9uLWRiIiwicXVlcnkiOiJ7XCJzZXNzaW9uVXJpXCI6XCJhaHAtc2Vzc2lvbjovZTUwM2Q4NzMtMTc4Yi00MTUzLWJkOWItMDgzMDQ3NGFjMWIyXCIsXCJ0b29sQ2FsbElkXCI6XCJjdXN0b21fY2FsbF9lYWI3YTcyZGI1OGU0MzQ4OWQ5ZmRkOGI5OGE1ODkxN1wiLFwiZmlsZVBhdGhcIjpcImM6XFxcXFVzZXJzXFxcXEhwXFxcXE9uZURyaXZlXFxcXERlc2t0b3BcXFxcRmlsZVN1cmVfUHJvamVjdFxcXFxiYWNrZW5kXFxcXGFwcFxcXFxtYWluLnB5XCIsXCJwYXJ0XCI6XCJhZnRlclwifSIsImNvbnRlbnRSZWYiOnRydWUsImZpbGVVcmkiOiJmaWxlOi8vL2MlM0EvVXNlcnMvSHAvT25lRHJpdmUvRGVza3RvcC9GaWxlU3VyZV9Qcm9qZWN0L2JhY2tlbmQvYXBwL21haW4ucHkifQ"
+          },
+          "diff": {
+            "added": 9,
+            "removed": 1
+          },
+          "undoStopId": "custom_call_eab7a72db58e43489d9fdd8b98a58917"
+        },
+        {
+          "kind": "externalEdit",
+          "uri": {
+            "$mid": 1,
+            "fsPath": "c:\\Users\\Hp\\OneDrive\\Desktop\\FileSure_Project\\backend\\tests\\test_search.py",
+            "_sep": 1,
+            "external": "file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/tests/test_search.py",
+            "path": "/c:/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/tests/test_search.py",
+            "scheme": "file"
+          },
+          "editKind": "edit",
+          "beforeContentUri": {
+            "$mid": 1,
+            "path": "/c:/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/tests/test_search.py",
+            "scheme": "vscode-agent-host",
+            "authority": "local",
+            "query": "_ah=eyJzY2hlbWUiOiJzZXNzaW9uLWRiIiwicXVlcnkiOiJ7XCJzZXNzaW9uVXJpXCI6XCJhaHAtc2Vzc2lvbjovZTUwM2Q4NzMtMTc4Yi00MTUzLWJkOWItMDgzMDQ3NGFjMWIyXCIsXCJ0b29sQ2FsbElkXCI6XCJjdXN0b21fY2FsbF9lYWI3YTcyZGI1OGU0MzQ4OWQ5ZmRkOGI5OGE1ODkxN1wiLFwiZmlsZVBhdGhcIjpcImM6XFxcXFVzZXJzXFxcXEhwXFxcXE9uZURyaXZlXFxcXERlc2t0b3BcXFxcRmlsZVN1cmVfUHJvamVjdFxcXFxiYWNrZW5kXFxcXHRlc3RzXFxcXHRlc3Rfc2VhcmNoLnB5XCIsXCJwYXJ0XCI6XCJiZWZvcmVcIn0iLCJjb250ZW50UmVmIjp0cnVlLCJmaWxlVXJpIjoiZmlsZTovLy9jJTNBL1VzZXJzL0hwL09uZURyaXZlL0Rlc2t0b3AvRmlsZVN1cmVfUHJvamVjdC9iYWNrZW5kL3Rlc3RzL3Rlc3Rfc2VhcmNoLnB5In0"
+          },
+          "afterContentUri": {
+            "$mid": 1,
+            "path": "/c:/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/tests/test_search.py",
+            "scheme": "vscode-agent-host",
+            "authority": "local",
+            "query": "_ah=eyJzY2hlbWUiOiJzZXNzaW9uLWRiIiwicXVlcnkiOiJ7XCJzZXNzaW9uVXJpXCI6XCJhaHAtc2Vzc2lvbjovZTUwM2Q4NzMtMTc4Yi00MTUzLWJkOWItMDgzMDQ3NGFjMWIyXCIsXCJ0b29sQ2FsbElkXCI6XCJjdXN0b21fY2FsbF9lYWI3YTcyZGI1OGU0MzQ4OWQ5ZmRkOGI5OGE1ODkxN1wiLFwiZmlsZVBhdGhcIjpcImM6XFxcXFVzZXJzXFxcXEhwXFxcXE9uZURyaXZlXFxcXERlc2t0b3BcXFxcRmlsZVN1cmVfUHJvamVjdFxcXFxiYWNrZW5kXFxcXHRlc3RzXFxcXHRlc3Rfc2VhcmNoLnB5XCIsXCJwYXJ0XCI6XCJhZnRlclwifSIsImNvbnRlbnRSZWYiOnRydWUsImZpbGVVcmkiOiJmaWxlOi8vL2MlM0EvVXNlcnMvSHAvT25lRHJpdmUvRGVza3RvcC9GaWxlU3VyZV9Qcm9qZWN0L2JhY2tlbmQvdGVzdHMvdGVzdF9zZWFyY2gucHkifQ"
+          },
+          "diff": {
+            "added": 15,
+            "removed": 1
+          },
+          "undoStopId": "custom_call_eab7a72db58e43489d9fdd8b98a58917"
+        },
+        {
+          "kind": "externalEdit",
+          "uri": {
+            "$mid": 1,
+            "fsPath": "c:\\Users\\Hp\\OneDrive\\Desktop\\FileSure_Project\\frontend\\src\\App.jsx",
+            "_sep": 1,
+            "external": "file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/App.jsx",
+            "path": "/c:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/App.jsx",
+            "scheme": "file"
+          },
+          "editKind": "edit",
+          "beforeContentUri": {
+            "$mid": 1,
+            "path": "/c:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/App.jsx",
+            "scheme": "vscode-agent-host",
+            "authority": "local",
+            "query": "_ah=eyJzY2hlbWUiOiJzZXNzaW9uLWRiIiwicXVlcnkiOiJ7XCJzZXNzaW9uVXJpXCI6XCJhaHAtc2Vzc2lvbjovZTUwM2Q4NzMtMTc4Yi00MTUzLWJkOWItMDgzMDQ3NGFjMWIyXCIsXCJ0b29sQ2FsbElkXCI6XCJjdXN0b21fY2FsbF9lYWI3YTcyZGI1OGU0MzQ4OWQ5ZmRkOGI5OGE1ODkxN1wiLFwiZmlsZVBhdGhcIjpcImM6XFxcXFVzZXJzXFxcXEhwXFxcXE9uZURyaXZlXFxcXERlc2t0b3BcXFxcRmlsZVN1cmVfUHJvamVjdFxcXFxmcm9udGVuZFxcXFxzcmNcXFxcQXBwLmpzeFwiLFwicGFydFwiOlwiYmVmb3JlXCJ9IiwiY29udGVudFJlZiI6dHJ1ZSwiZmlsZVVyaSI6ImZpbGU6Ly8vYyUzQS9Vc2Vycy9IcC9PbmVEcml2ZS9EZXNrdG9wL0ZpbGVTdXJlX1Byb2plY3QvZnJvbnRlbmQvc3JjL0FwcC5qc3gifQ"
+          },
+          "afterContentUri": {
+            "$mid": 1,
+            "path": "/c:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/App.jsx",
+            "scheme": "vscode-agent-host",
+            "authority": "local",
+            "query": "_ah=eyJzY2hlbWUiOiJzZXNzaW9uLWRiIiwicXVlcnkiOiJ7XCJzZXNzaW9uVXJpXCI6XCJhaHAtc2Vzc2lvbjovZTUwM2Q4NzMtMTc4Yi00MTUzLWJkOWItMDgzMDQ3NGFjMWIyXCIsXCJ0b29sQ2FsbElkXCI6XCJjdXN0b21fY2FsbF9lYWI3YTcyZGI1OGU0MzQ4OWQ5ZmRkOGI5OGE1ODkxN1wiLFwiZmlsZVBhdGhcIjpcImM6XFxcXFVzZXJzXFxcXEhwXFxcXE9uZURyaXZlXFxcXERlc2t0b3BcXFxcRmlsZVN1cmVfUHJvamVjdFxcXFxmcm9udGVuZFxcXFxzcmNcXFxcQXBwLmpzeFwiLFwicGFydFwiOlwiYWZ0ZXJcIn0iLCJjb250ZW50UmVmIjp0cnVlLCJmaWxlVXJpIjoiZmlsZTovLy9jJTNBL1VzZXJzL0hwL09uZURyaXZlL0Rlc2t0b3AvRmlsZVN1cmVfUHJvamVjdC9mcm9udGVuZC9zcmMvQXBwLmpzeCJ9"
+          },
+          "diff": {
+            "added": 2,
+            "removed": 1
+          },
+          "undoStopId": "custom_call_eab7a72db58e43489d9fdd8b98a58917"
+        },
+        {
+          "kind": "externalEdit",
+          "uri": {
+            "$mid": 1,
+            "external": "file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/Sidebar.jsx",
+            "path": "/c:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/Sidebar.jsx",
+            "scheme": "file"
+          },
+          "editKind": "edit",
+          "beforeContentUri": {
+            "$mid": 1,
+            "path": "/c:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/Sidebar.jsx",
+            "scheme": "vscode-agent-host",
+            "authority": "local",
+            "query": "_ah=eyJzY2hlbWUiOiJzZXNzaW9uLWRiIiwicXVlcnkiOiJ7XCJzZXNzaW9uVXJpXCI6XCJhaHAtc2Vzc2lvbjovZTUwM2Q4NzMtMTc4Yi00MTUzLWJkOWItMDgzMDQ3NGFjMWIyXCIsXCJ0b29sQ2FsbElkXCI6XCJjdXN0b21fY2FsbF9lYWI3YTcyZGI1OGU0MzQ4OWQ5ZmRkOGI5OGE1ODkxN1wiLFwiZmlsZVBhdGhcIjpcImM6XFxcXFVzZXJzXFxcXEhwXFxcXE9uZURyaXZlXFxcXERlc2t0b3BcXFxcRmlsZVN1cmVfUHJvamVjdFxcXFxmcm9udGVuZFxcXFxzcmNcXFxcY29tcG9uZW50c1xcXFxTaWRlYmFyLmpzeFwiLFwicGFydFwiOlwiYmVmb3JlXCJ9IiwiY29udGVudFJlZiI6dHJ1ZSwiZmlsZVVyaSI6ImZpbGU6Ly8vYyUzQS9Vc2Vycy9IcC9PbmVEcml2ZS9EZXNrdG9wL0ZpbGVTdXJlX1Byb2plY3QvZnJvbnRlbmQvc3JjL2NvbXBvbmVudHMvU2lkZWJhci5qc3gifQ"
+          },
+          "afterContentUri": {
+            "$mid": 1,
+            "path": "/c:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/Sidebar.jsx",
+            "scheme": "vscode-agent-host",
+            "authority": "local",
+            "query": "_ah=eyJzY2hlbWUiOiJzZXNzaW9uLWRiIiwicXVlcnkiOiJ7XCJzZXNzaW9uVXJpXCI6XCJhaHAtc2Vzc2lvbjovZTUwM2Q4NzMtMTc4Yi00MTUzLWJkOWItMDgzMDQ3NGFjMWIyXCIsXCJ0b29sQ2FsbElkXCI6XCJjdXN0b21fY2FsbF9lYWI3YTcyZGI1OGU0MzQ4OWQ5ZmRkOGI5OGE1ODkxN1wiLFwiZmlsZVBhdGhcIjpcImM6XFxcXFVzZXJzXFxcXEhwXFxcXE9uZURyaXZlXFxcXERlc2t0b3BcXFxcRmlsZVN1cmVfUHJvamVjdFxcXFxmcm9udGVuZFxcXFxzcmNcXFxcY29tcG9uZW50c1xcXFxTaWRlYmFyLmpzeFwiLFwicGFydFwiOlwiYWZ0ZXJcIn0iLCJjb250ZW50UmVmIjp0cnVlLCJmaWxlVXJpIjoiZmlsZTovLy9jJTNBL1VzZXJzL0hwL09uZURyaXZlL0Rlc2t0b3AvRmlsZVN1cmVfUHJvamVjdC9mcm9udGVuZC9zcmMvY29tcG9uZW50cy9TaWRlYmFyLmpzeCJ9"
+          },
+          "diff": {
+            "added": 15,
+            "removed": 0
+          },
+          "undoStopId": "custom_call_eab7a72db58e43489d9fdd8b98a58917"
+        },
+        {
+          "kind": "externalEdit",
+          "uri": {
+            "$mid": 1,
+            "fsPath": "c:\\Users\\Hp\\OneDrive\\Desktop\\FileSure_Project\\frontend\\src\\components\\FilterChips.jsx",
+            "_sep": 1,
+            "external": "file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/FilterChips.jsx",
+            "path": "/c:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/FilterChips.jsx",
+            "scheme": "file"
+          },
+          "editKind": "edit",
+          "beforeContentUri": {
+            "$mid": 1,
+            "path": "/c:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/FilterChips.jsx",
+            "scheme": "vscode-agent-host",
+            "authority": "local",
+            "query": "_ah=eyJzY2hlbWUiOiJzZXNzaW9uLWRiIiwicXVlcnkiOiJ7XCJzZXNzaW9uVXJpXCI6XCJhaHAtc2Vzc2lvbjovZTUwM2Q4NzMtMTc4Yi00MTUzLWJkOWItMDgzMDQ3NGFjMWIyXCIsXCJ0b29sQ2FsbElkXCI6XCJjdXN0b21fY2FsbF9lYWI3YTcyZGI1OGU0MzQ4OWQ5ZmRkOGI5OGE1ODkxN1wiLFwiZmlsZVBhdGhcIjpcImM6XFxcXFVzZXJzXFxcXEhwXFxcXE9uZURyaXZlXFxcXERlc2t0b3BcXFxcRmlsZVN1cmVfUHJvamVjdFxcXFxmcm9udGVuZFxcXFxzcmNcXFxcY29tcG9uZW50c1xcXFxGaWx0ZXJDaGlwcy5qc3hcIixcInBhcnRcIjpcImJlZm9yZVwifSIsImNvbnRlbnRSZWYiOnRydWUsImZpbGVVcmkiOiJmaWxlOi8vL2MlM0EvVXNlcnMvSHAvT25lRHJpdmUvRGVza3RvcC9GaWxlU3VyZV9Qcm9qZWN0L2Zyb250ZW5kL3NyYy9jb21wb25lbnRzL0ZpbHRlckNoaXBzLmpzeCJ9"
+          },
+          "afterContentUri": {
+            "$mid": 1,
+            "path": "/c:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/FilterChips.jsx",
+            "scheme": "vscode-agent-host",
+            "authority": "local",
+            "query": "_ah=eyJzY2hlbWUiOiJzZXNzaW9uLWRiIiwicXVlcnkiOiJ7XCJzZXNzaW9uVXJpXCI6XCJhaHAtc2Vzc2lvbjovZTUwM2Q4NzMtMTc4Yi00MTUzLWJkOWItMDgzMDQ3NGFjMWIyXCIsXCJ0b29sQ2FsbElkXCI6XCJjdXN0b21fY2FsbF9lYWI3YTcyZGI1OGU0MzQ4OWQ5ZmRkOGI5OGE1ODkxN1wiLFwiZmlsZVBhdGhcIjpcImM6XFxcXFVzZXJzXFxcXEhwXFxcXE9uZURyaXZlXFxcXERlc2t0b3BcXFxcRmlsZVN1cmVfUHJvamVjdFxcXFxmcm9udGVuZFxcXFxzcmNcXFxcY29tcG9uZW50c1xcXFxGaWx0ZXJDaGlwcy5qc3hcIixcInBhcnRcIjpcImFmdGVyXCJ9IiwiY29udGVudFJlZiI6dHJ1ZSwiZmlsZVVyaSI6ImZpbGU6Ly8vYyUzQS9Vc2Vycy9IcC9PbmVEcml2ZS9EZXNrdG9wL0ZpbGVTdXJlX1Byb2plY3QvZnJvbnRlbmQvc3JjL2NvbXBvbmVudHMvRmlsdGVyQ2hpcHMuanN4In0"
+          },
+          "diff": {
+            "added": 2,
+            "removed": 0
+          },
+          "undoStopId": "custom_call_eab7a72db58e43489d9fdd8b98a58917"
+        },
+        {
+          "kind": "externalEdit",
+          "uri": {
+            "$mid": 1,
+            "fsPath": "c:\\Users\\Hp\\OneDrive\\Desktop\\FileSure_Project\\frontend\\src\\components\\CompanyCard.jsx",
+            "_sep": 1,
+            "external": "file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/CompanyCard.jsx",
+            "path": "/c:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/CompanyCard.jsx",
+            "scheme": "file"
+          },
+          "editKind": "edit",
+          "beforeContentUri": {
+            "$mid": 1,
+            "path": "/c:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/CompanyCard.jsx",
+            "scheme": "vscode-agent-host",
+            "authority": "local",
+            "query": "_ah=eyJzY2hlbWUiOiJzZXNzaW9uLWRiIiwicXVlcnkiOiJ7XCJzZXNzaW9uVXJpXCI6XCJhaHAtc2Vzc2lvbjovZTUwM2Q4NzMtMTc4Yi00MTUzLWJkOWItMDgzMDQ3NGFjMWIyXCIsXCJ0b29sQ2FsbElkXCI6XCJjdXN0b21fY2FsbF9lYWI3YTcyZGI1OGU0MzQ4OWQ5ZmRkOGI5OGE1ODkxN1wiLFwiZmlsZVBhdGhcIjpcImM6XFxcXFVzZXJzXFxcXEhwXFxcXE9uZURyaXZlXFxcXERlc2t0b3BcXFxcRmlsZVN1cmVfUHJvamVjdFxcXFxmcm9udGVuZFxcXFxzcmNcXFxcY29tcG9uZW50c1xcXFxDb21wYW55Q2FyZC5qc3hcIixcInBhcnRcIjpcImJlZm9yZVwifSIsImNvbnRlbnRSZWYiOnRydWUsImZpbGVVcmkiOiJmaWxlOi8vL2MlM0EvVXNlcnMvSHAvT25lRHJpdmUvRGVza3RvcC9GaWxlU3VyZV9Qcm9qZWN0L2Zyb250ZW5kL3NyYy9jb21wb25lbnRzL0NvbXBhbnlDYXJkLmpzeCJ9"
+          },
+          "afterContentUri": {
+            "$mid": 1,
+            "path": "/c:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/CompanyCard.jsx",
+            "scheme": "vscode-agent-host",
+            "authority": "local",
+            "query": "_ah=eyJzY2hlbWUiOiJzZXNzaW9uLWRiIiwicXVlcnkiOiJ7XCJzZXNzaW9uVXJpXCI6XCJhaHAtc2Vzc2lvbjovZTUwM2Q4NzMtMTc4Yi00MTUzLWJkOWItMDgzMDQ3NGFjMWIyXCIsXCJ0b29sQ2FsbElkXCI6XCJjdXN0b21fY2FsbF9lYWI3YTcyZGI1OGU0MzQ4OWQ5ZmRkOGI5OGE1ODkxN1wiLFwiZmlsZVBhdGhcIjpcImM6XFxcXFVzZXJzXFxcXEhwXFxcXE9uZURyaXZlXFxcXERlc2t0b3BcXFxcRmlsZVN1cmVfUHJvamVjdFxcXFxmcm9udGVuZFxcXFxzcmNcXFxcY29tcG9uZW50c1xcXFxDb21wYW55Q2FyZC5qc3hcIixcInBhcnRcIjpcImFmdGVyXCJ9IiwiY29udGVudFJlZiI6dHJ1ZSwiZmlsZVVyaSI6ImZpbGU6Ly8vYyUzQS9Vc2Vycy9IcC9PbmVEcml2ZS9EZXNrdG9wL0ZpbGVTdXJlX1Byb2plY3QvZnJvbnRlbmQvc3JjL2NvbXBvbmVudHMvQ29tcGFueUNhcmQuanN4In0"
+          },
+          "diff": {
+            "added": 1,
+            "removed": 0
+          },
+          "undoStopId": "custom_call_eab7a72db58e43489d9fdd8b98a58917"
+        },
+        {
+          "value": "The backend already had the incorporation field in its CSV but wasn’t returning or filtering it. I’ve connected the data through the API and added inclusive date-range controls and detail display; I’m validating both app builds now.",
+          "isTrusted": false,
+          "supportThemeIcons": false,
+          "supportHtml": false,
+          "supportAlertSyntax": false
+        },
+        {
+          "kind": "toolInvocationSerialized",
+          "toolCallId": "call_5233613c42814f84925f842250029ec9",
+          "toolId": "powershell",
+          "source": {
+            "type": "internal",
+            "label": "Built-In"
+          },
+          "invocationMessage": {
+            "value": "Running `Set-Location frontend; npm run build`",
+            "isTrusted": false,
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false
+          },
+          "isConfirmed": {
+            "type": 1
+          },
+          "isComplete": true,
+          "summary": {
+            "kind": "command"
+          },
+          "toolSpecificData": {
+            "kind": "terminal",
+            "commandLine": {
+              "original": "Set-Location frontend; npm run build"
+            },
+            "editable": false,
+            "intention": "Build frontend application",
+            "language": "powershell",
+            "terminalCommandOutput": {
+              "text": "> build\r\n> vite build\r\n\r\nvite v6.4.6 building for production...\r\ntransforming...\r\n✓ 42 modules transformed.\r\nrendering chunks...\r\ncomputing gzip size...\r\ndist/index.html                   0.40 kB │ gzip:  0.27 kB\r\ndist/assets/index-D5MYKFQi.css   25.28 kB │ gzip:  6.33 kB\r\ndist/assets/index-CLEyLo6B.js   154.63 kB │ gzip: 50.11 kB\r\n✓ built in 1.80s\r\n"
+            },
+            "terminalCommandState": {
+              "exitCode": 0
+            }
+          },
+          "isAttachedToThinking": false
+        },
+        {
+          "kind": "toolInvocationSerialized",
+          "toolCallId": "call_340021761a1c45fcbd5d423659ef9ca7",
+          "toolId": "powershell",
+          "source": {
+            "type": "internal",
+            "label": "Built-In"
+          },
+          "invocationMessage": {
+            "value": "Running `backend\\.venv\\Scripts\\python.exe -m pytest backend\\tests`",
+            "isTrusted": false,
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false
+          },
+          "isConfirmed": {
+            "type": 1
+          },
+          "isComplete": true,
+          "summary": {
+            "kind": "command"
+          },
+          "toolSpecificData": {
+            "kind": "terminal",
+            "commandLine": {
+              "original": "backend\\.venv\\Scripts\\python.exe -m pytest backend\\tests"
+            },
+            "editable": false,
+            "intention": "Run backend search tests",
+            "language": "powershell",
+            "terminalCommandOutput": {
+              "text": "============================= test session starts =============================\r\nplatform win32 -- Python 3.13.5, pytest-9.2.0, pluggy-1.7.0\r\nrootdir: C:\\Users\\Hp\\OneDrive\\Desktop\\FileSure_Project\\backend\r\nconfigfile: pytest.ini\r\nplugins: anyio-4.16.0\r\ncollected 11 items\r\n\r\nbackend\\tests\\test_search.py ...........                                 [100%]\r\n\r\n============================= 11 passed in 0.63s ==============================\r\n"
+            },
+            "terminalCommandState": {
+              "exitCode": 0
+            }
+          },
+          "isAttachedToThinking": false
+        },
+        {
+          "kind": "thinking",
+          "id": "a02c6839-6531-458c-8439-4ad9c8927e79",
+          "value": "**Inspecting backend and tests**\n\nI might need to inspect the git diff and check the API parameters. It's important to verify if the backend endpoint can filter and return data correctly. I can run a quick Python test, as the existing unit tests already cover search functionalities and data returns. I should also consider running full tests, ensuring no preexisting modified status and checking for any diff using git diff --check and output from a single PowerShell command.",
+          "reasoningTimingSource": "provider",
+          "generatedTitle": "Inspecting backend and tests"
+        },
+        {
+          "kind": "toolInvocationSerialized",
+          "toolCallId": "call_17421e27cebd4398ac05547d4a7280fa",
+          "toolId": "powershell",
+          "source": {
+            "type": "internal",
+            "label": "Built-In"
+          },
+          "invocationMessage": {
+            "value": "Running `git diff --check; git status --short; git diff -- backend\\app\\data.py backend...`",
+            "isTrusted": false,
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false
+          },
+          "isConfirmed": {
+            "type": 1
+          },
+          "isComplete": true,
+          "summary": {
+            "kind": "command"
+          },
+          "toolSpecificData": {
+            "kind": "terminal",
+            "commandLine": {
+              "original": "git diff --check; git status --short; git diff -- backend\\app\\data.py backend\\app\\search.py backend\\app\\main.py backend\\tests\\test_search.py frontend\\src\\App.jsx frontend\\src\\components\\Sidebar.jsx frontend\\src\\components\\FilterChips.jsx frontend\\src\\components\\CompanyCard.jsx"
+            },
+            "editable": false,
+            "intention": "Review incorporation date changes",
+            "language": "powershell",
+            "terminalCommandOutput": {
+              "text": "warning: in the working copy of 'backend/app/data.py', LF will be replaced by CRLF the next time Git touches it\r\nwarning: in the working copy of 'backend/app/main.py', LF will be replaced by CRLF the next time Git touches it\r\nwarning: in the working copy of 'backend/app/search.py', LF will be replaced by CRLF the next time Git touches it\r\nwarning: in the working copy of 'backend/tests/test_search.py', LF will be replaced by CRLF the next time Git touches it\r\nwarning: in the working copy of 'frontend/src/components/FilterChips.jsx', LF will be replaced by CRLF the next time Git touches it\r\nwarning: in the working copy of 'frontend/src/components/Sidebar.jsx', LF will be replaced by CRLF the next time Git touches it\r\n M backend/app/data.py\r\n M backend/app/main.py\r\n M backend/app/search.py\r\n M backend/tests/test_search.py\r\n M frontend/src/App.jsx\r\n M frontend/src/components/CompanyCard.jsx\r\n M frontend/src/components/FilterChips.jsx\r\n M frontend/src/components/Sidebar.jsx\r\nwarning: in the working copy of 'backend/app/data.py', LF will be replaced by CRLF the next time Git touches it\r\nwarning: in the working copy of 'backend/app/main.py', LF will be replaced by CRLF the next time Git touches it\r\nwarning: in the working copy of 'backend/app/search.py', LF will be replaced by CRLF the next time Git touches it\r\nwarning: in the working copy of 'backend/tests/test_search.py', LF will be replaced by CRLF the next time Git touches it\r\nwarning: in the working copy of 'frontend/src/components/FilterChips.jsx', LF will be replaced by CRLF the next time Git touches it\r\nwarning: in the working copy of 'frontend/src/components/Sidebar.jsx', LF will be replaced by CRLF the next time Git touches it\r\ndiff --git a/backend/app/data.py b/backend/app/data.py\r\nindex c379d8a..f640919 100644\r\n--- a/backend/app/data.py\r\n+++ b/backend/app/data.py\r\n@@ -1,5 +1,6 @@\r\n import csv\r\n import re\r\n+from datetime import date\r\n from pathlib import Path\r\n \r\n COLUMNS = {\"company_number\", \"name\", \"old_name\", \"state\", \"incorporated\",\r\n@@ -53,6 +54,11 @@ def load(path: Path) -> list[dict]:\r\n             problems.append(f\"unknown state '{r['state']}'\")\r\n         if not status:\r\n             problems.append(f\"unknown status '{r['status']}'\")\r\n+        try:\r\n+            incorporated = date.fromisoformat(r[\"incorporated\"]).isoformat()\r\n+        except ValueError:\r\n+            incorporated = \"\"\r\n+            problems.append(\"bad incorporation date\")\r\n         if not (capital.isdecimal() and int(capital) <= MAX_CAPITAL):\r\n             problems.append(\"bad capital\")\r\n         seen.add(number)\r\n@@ -61,7 +67,8 @@ def load(path: Path) -> list[dict]:\r\n             continue\r\n         companies.append({\r\n             \"company_number\": number, \"name\": r[\"name\"], \"old_name\": r[\"old_name\"],\r\n-            \"state\": state, \"status\": status, \"paid_up_capital_inr\": int(capital),\r\n+            \"state\": state, \"incorporated\": incorporated, \"status\": status,\r\n+            \"paid_up_capital_inr\": int(capital),\r\n             \"_name\": normalize(r[\"name\"]), \"_old\": normalize(r[\"old_name\"]),\r\n         })\r\n     if errors:\r\ndiff --git a/backend/app/main.py b/backend/app/main.py\r\nindex 9764959..aaaa570 100644\r\n--- a/backend/app/main.py\r\n+++ b/backend/app/main.py\r\n@@ -1,4 +1,5 @@\r\n import os\r\n+from datetime import date\r\n from pathlib import Path\r\n from typing import Literal\r\n \r\n@@ -32,6 +33,8 @@ def companies(\r\n     status: list[str] = Query([]),\r\n     min_capital: int = Query(0, ge=0, le=MAX_CAPITAL),\r\n     max_capital: int = Query(MAX_CAPITAL, ge=0, le=MAX_CAPITAL),\r\n+    incorporated_from: date | None = None,\r\n+    incorporated_to: date | None = None,\r\n     sort_by: Literal[\"relevance\", \"name\", \"capital\"] = \"relevance\",\r\n     order: Literal[\"asc\", \"desc\"] = \"asc\",\r\n     page: int = Query(1, ge=1),\r\n@@ -43,5 +46,10 @@ def companies(\r\n         raise HTTPException(422, \"Unknown status\")\r\n     if min_capital > max_capital:\r\n         raise HTTPException(422, \"Minimum capital is above maximum\")\r\n+    if incorporated_from and incorporated_to and incorporated_from > incorporated_to:\r\n+        raise HTTPException(422, \"Incorporation start date is after end date\")\r\n     return search(COMPANIES, name, company_number, state, status,\r\n-                  min_capital, max_capital, sort_by, order, page, limit)\r\n+                  min_capital, max_capital,\r\n+                  incorporated_from.isoformat() if incorporated_from else \"\",\r\n+                  incorporated_to.isoformat() if incorporated_to else \"\",\r\n+                  sort_by, order, page, limit)\r\ndiff --git a/backend/app/search.py b/backend/app/search.py\r\nindex 8e1a647..ac3e4d3 100644\r\n--- a/backend/app/search.py\r\n+++ b/backend/app/search.py\r\n@@ -25,7 +25,8 @@ def match_name(query: str, name: str):\r\n \r\n \r\n def search(companies, name=\"\", number=\"\", state=\"\", statuses=(), min_capital=0,\r\n-           max_capital=100_000_000, sort_by=\"relevance\", order=\"asc\", page=1, limit=20):\r\n+           max_capital=100_000_000, incorporated_from=\"\", incorporated_to=\"\",\r\n+           sort_by=\"relevance\", order=\"asc\", page=1, limit=20):\r\n     query, number = normalize(name), number.strip().upper()\r\n     if name.strip() and not query:\r\n         query = name.strip().lower()  # only a suffix or symbols was typed\r\n@@ -37,6 +38,10 @@ def search(companies, name=\"\", number=\"\", state=\"\", statuses=(), min_capital=0,\r\n             continue\r\n         if statuses and c[\"status\"] not in statuses:\r\n             continue\r\n+        if incorporated_from and c[\"incorporated\"] < incorporated_from:\r\n+            continue\r\n+        if incorporated_to and c[\"incorporated\"] > incorporated_to:\r\n+            continue\r\n         if not min_capital <= c[\"paid_up_capital_inr\"] <= max_capital:\r\n             continue\r\n         rank, reasons = (0, 0), []\r\ndiff --git a/backend/tests/test_search.py b/backend/tests/test_search.py\r\nindex 7e86a44..7dc9971 100644\r\n--- a/backend/tests/test_search.py\r\n+++ b/backend/tests/test_search.py\r\n@@ -4,7 +4,7 @@ from app.data import load, normalize\r\n from app.search import search\r\n \r\n HEADER = \"company_number,name,old_name,state,incorporated,status,paid_up_capital_inr\\n\"\r\n-ROW = \"U63241UP2023PTC100000,Reliance Digital Pvt. Ltd.,Sharma Traders,Uttar Pradesh,x,Active,5000000\\n\"\r\n+ROW = \"U63241UP2023PTC100000,Reliance Digital Pvt. Ltd.,Sharma Traders,Uttar Pradesh,2023-07-22,Active,5000000\\n\"\r\n \r\n \r\n def make(tmp_path, body):\r\n@@ -20,6 +20,7 @@ def test_normalize():\r\n def test_load_public_limited_company_number(tmp_path):\r\n     companies = make(tmp_path, ROW.replace(\"PTC\", \"PLC\"))\r\n     assert companies[0][\"company_number\"] == \"U63241UP2023PLC100000\"\r\n+    assert companies[0][\"incorporated\"] == \"2023-07-22\"\r\n \r\n \r\n @pytest.mark.parametrize(\"query\", [\"reliance digital\", \"reliancedigital\", \"relaince\", \"sharma\"])\r\n@@ -31,7 +32,20 @@ def test_partial_number(tmp_path):\r\n     assert search(make(tmp_path, ROW), number=\"up2023\")[\"total\"] == 1\r\n \r\n \r\n+def test_incorporation_date_range_is_inclusive(tmp_path):\r\n+    companies = make(tmp_path, ROW)\r\n+    assert search(companies, incorporated_from=\"2023-07-22\",\r\n+                  incorporated_to=\"2023-07-22\")[\"total\"] == 1\r\n+    assert search(companies, incorporated_from=\"2023-07-23\")[\"total\"] == 0\r\n+    assert search(companies, incorporated_to=\"2023-07-21\")[\"total\"] == 0\r\n+\r\n+\r\n @pytest.mark.parametrize(\"body\", [\"\", ROW + ROW])\r\n def test_invalid_csv(tmp_path, body):\r\n     with pytest.raises(ValueError):\r\n         make(tmp_path, body)\r\n+\r\n+\r\n+def test_invalid_incorporation_date(tmp_path):\r\n+    with pytest.raises(ValueError, match=\"bad incorporation date\"):\r\n+        make(tmp_path, ROW.replace(\"2023-07-22\", \"not-a-date\"))\r\ndiff --git a/frontend/src/App.jsx b/frontend/src/App.jsx\r\nindex 4f612ab..ac07165 100644\r\n--- a/frontend/src/App.jsx\r\n+++ b/frontend/src/App.jsx\r\n@@ -9,7 +9,8 @@ import useCompanySearch from \"./hooks/useCompanySearch.js\";\r\n \r\n const EMPTY = {\r\n   name: \"\", company_number: \"\", state: \"\", status: [],\r\n-  min_capital: 0, max_capital: 1e8, sort_by: \"relevance\", order: \"asc\", page: 1,\r\n+  min_capital: 0, max_capital: 1e8, incorporated_from: \"\", incorporated_to: \"\",\r\n+  sort_by: \"relevance\", order: \"asc\", page: 1,\r\n };\r\n \r\n export default function App() {\r\ndiff --git a/frontend/src/components/CompanyCard.jsx b/frontend/src/components/CompanyCard.jsx\r\nindex 3e7700f..28b1dcd 100644\r\n--- a/frontend/src/components/CompanyCard.jsx\r\n+++ b/frontend/src/components/CompanyCard.jsx\r\n@@ -39,6 +39,7 @@ export default function CompanyCard({ company: c }) {\r\n           <Detail label=\"Current name\" value={c.name} wide />\r\n           <Detail label=\"Previous name\" value={c.old_name || \"None recorded\"} wide />\r\n           <Detail label=\"Company number\" value={c.company_number} />\r\n+          <Detail label=\"Date incorporated\" value={c.incorporated} />\r\n           <Detail label=\"State\" value={c.state} />\r\n           <Detail label=\"Status\" value={c.status} />\r\n           <Detail label=\"Paid-up capital\"\r\ndiff --git a/frontend/src/components/FilterChips.jsx b/frontend/src/components/FilterChips.jsx\r\nindex 1565d49..180dcb1 100644\r\n--- a/frontend/src/components/FilterChips.jsx\r\n+++ b/frontend/src/components/FilterChips.jsx\r\n@@ -8,6 +8,8 @@ export default function FilterChips({ filters: f, update }) {\r\n     ...f.status.map((s) => [s, { status: f.status.filter((x) => x !== s) }]),\r\n     f.min_capital > 0 && [`From ${formatCapital(f.min_capital)}`, { min_capital: 0 }],\r\n     f.max_capital < 1e8 && [`Up to ${formatCapital(f.max_capital)}`, { max_capital: 1e8 }],\r\n+    f.incorporated_from && [`Incorporated from ${f.incorporated_from}`, { incorporated_from: \"\" }],\r\n+    f.incorporated_to && [`Incorporated through ${f.incorporated_to}`, { incorporated_to: \"\" }],\r\n   ].filter(Boolean);\r\n \r\n   return (\r\ndiff --git a/frontend/src/components/Sidebar.jsx b/frontend/src/components/Sidebar.jsx\r\nindex 0f4b437..b45aad0 100644\r\n--- a/frontend/src/components/Sidebar.jsx\r\n+++ b/frontend/src/components/Sidebar.jsx\r\n@@ -11,6 +11,21 @@ export default function Sidebar({ filters, update, onReset }) {\r\n         onChange={(status) => update({ status })} />\r\n       <CapitalSlider min={filters.min_capital} max={filters.max_capital}\r\n         onChange={(min_capital, max_capital) => update({ min_capital, max_capital })} />\r\n+      <fieldset className=\"space-y-2\">\r\n+        <legend className=\"text-sm font-medium\">Date incorporated</legend>\r\n+        <label className=\"block\">\r\n+          <span className=\"mb-1 block text-xs text-slate-500\">From</span>\r\n+          <input className=\"field\" type=\"date\" value={filters.incorporated_from}\r\n+            max={filters.incorporated_to || undefined}\r\n+            onChange={(e) => update({ incorporated_from: e.target.value })} />\r\n+        </label>\r\n+        <label className=\"block\">\r\n+          <span className=\"mb-1 block text-xs text-slate-500\">To</span>\r\n+          <input className=\"field\" type=\"date\" value={filters.incorporated_to}\r\n+            min={filters.incorporated_from || undefined}\r\n+            onChange={(e) => update({ incorporated_to: e.target.value })} />\r\n+        </label>\r\n+      </fieldset>\r\n       <button className=\"text-sm underline\" onClick={onReset}>Reset filters</button>\r\n     </aside>\r\n   );\r\n"
+            },
+            "terminalCommandState": {
+              "exitCode": 0
+            }
+          }
+        },
+        {
+          "kind": "thinking",
+          "id": "635aee38-40e4-4e53-8f3c-f6807711c29a",
+          "value": "**Evaluating API Integration**\n\nI’m looking at the potential issues with UI settings where the lower value can’t be set above the existing maximum. It's reassuring that the browser prevents these invalid inputs. I’m considering whether the displayed date field might be empty if the API data doesn’t return anything. To confirm the main companies’ values, I might need to invoke the API directly through the FastAPI app. I’ll explore running tests with pytest and maybe add API tests using TestClient to ensure everything works.\n\n**Creating API Tests**\n\nI'm considering creating a test using direct calls to the main companies function, but it looks like the default parameters are set up as Query objects, which is a bit cumbersome when passing all named arguments. I need to check if httpx is installed in my Python environment. I could directly invoke the function with named arguments, but I'm worried about the default Query objects, especially regarding state and statuses. I should also confirm the TestClient's requirements, as it might rely on httpx without being listed. Let's clarify that.",
+          "reasoningTimingSource": "provider"
+        },
+        {
+          "kind": "thinking",
+          "id": "6dcfdba9-78a0-4601-b169-ae8a12eadc40",
+          "value": "\n\n**Verifying API queries**\n\nI’m considering how to verify the API query directly using a lightweight Python command with FastAPI TestClient. If there's anything missing, I might just skip it. My tests and Vite build should be sufficient. I'll include markdown links to all referenced files and keep them concise, mentioning tests. It seems validation warnings can be ignored, and no documentation is required. Since the user requested changes, I'll ensure they’re reflected clearly in the final answer.",
+          "reasoningTimingSource": "provider"
+        },
+        {
+          "value": "Added **Date incorporated** start/end filters. They filter results inclusively, appear as removable filter chips, and the incorporation date is now shown in expanded company details.\n\nValidated: backend tests passed (11) and the frontend production build succeeded.",
+          "isTrusted": false,
+          "supportThemeIcons": false,
+          "supportHtml": false,
+          "supportAlertSyntax": false
+        }
+      ],
+      "agent": {
+        "id": "agent-host-copilotcli",
+        "name": "agent-host-copilotcli",
+        "fullName": "Copilot",
+        "description": "Copilot SDK agent running in the local agent host process",
+        "extensionId": {
+          "value": "vscode.agent-host",
+          "_lower": "vscode.agent-host"
+        },
+        "extensionPublisherId": "vscode",
+        "extensionDisplayName": "Agent Host",
+        "isDefault": false,
+        "isDynamic": true,
+        "isCore": true,
+        "metadata": {
+          "themeIcon": {
+            "id": "copilot"
+          }
+        },
+        "slashCommands": [],
+        "locations": [
+          "panel"
+        ],
+        "modes": [
+          "agent",
+          "ask"
+        ],
+        "disambiguation": []
+      },
+      "timestamp": 1798221542993,
+      "modelId": "agent-host-copilotcli:auto",
+      "responseId": "response_4026c649-42a8-46e0-999e-bef40fe8d766",
+      "result": {
+        "details": "Copilot Fusion (gpt-6-luna) • 1.3 credits"
+      },
+      "responseMarkdownInfo": [],
+      "modelState": {
+        "value": 1,
+        "completedAt": 1798221631993
+      },
+      "contentReferences": [],
+      "codeCitations": [],
+      "responseTimestamp": 1798221542993,
+      "timeSpentWaiting": 0,
+      "promptTokens": 50370,
+      "completionTokens": 5483,
+      "lastCallCompletionTokens": 673,
+      "latestModelCall": {
+        "duration": 10166,
+        "outputTokens": 673
+      },
+      "copilotCredits": 1.2640595,
+      "modelTotals": [
+        {
+          "model": "gpt-6-luna",
+          "inputTokens": 410392,
+          "cachedTokens": 359992,
+          "outputTokens": 5483
+        }
+      ],
+      "sessionCopilotCredits": 1.144052,
+      "sessionCopilotCreditsStatus": "complete",
+      "elapsedMs": 89000
+    },
+    {
+      "requestId": "4d885e47-7668-4bbb-b596-c3a94526cbde",
+      "message": {
+        "parts": [
+          {
+            "range": {
+              "start": 0,
+              "endExclusive": 59
+            },
+            "editorRange": {
+              "startLineNumber": 1,
+              "startColumn": 1,
+              "endLineNumber": 1,
+              "endColumn": 60
+            },
+            "text": "add a drop down filter from newest to oldest and vice versa",
+            "kind": "text"
+          }
+        ],
+        "text": "add a drop down filter from newest to oldest and vice versa"
+      },
+      "variableData": {
+        "variables": [
+          {
+            "kind": "file",
+            "id": "file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/Sidebar.jsx",
+            "name": "file:Sidebar.jsx",
+            "value": {
+              "$mid": 1,
+              "fsPath": "c:\\Users\\Hp\\OneDrive\\Desktop\\FileSure_Project\\frontend\\src\\components\\Sidebar.jsx",
+              "_sep": 1,
+              "external": "file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/Sidebar.jsx",
+              "path": "/c:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/Sidebar.jsx",
+              "scheme": "file"
+            }
+          }
+        ]
+      },
+      "response": [
+        {
+          "kind": "thinking",
+          "id": "2d4f24c7-65d0-4384-b459-65b23632cd53",
+          "value": "**Implementing dropdown filters**\n\nI see that we need to maintain the same feature but also implement a filter dropdown for newest and oldest ordering options. I think I need to inspect the current code to find out what sorting options are already available in SortSelect. It seems I might have to search the backend and check components like App, SortSelect, and the Sidebar—maybe this involves around five calls? I should ensure that tools commentary reflects the next tool call clearly.",
+          "reasoningTimingSource": "provider",
+          "generatedTitle": "Implementing dropdown filters"
+        },
+        {
+          "value": "I’ll add an incorporation-date sort option alongside the existing filters and make sure it orders results in both directions.",
+          "isTrusted": false,
+          "supportThemeIcons": false,
+          "supportHtml": false,
+          "supportAlertSyntax": false
+        },
+        {
+          "kind": "toolInvocationSerialized",
+          "toolCallId": "call_158e69c1d193422bb22b14a722d5c9fb",
+          "toolId": "view",
+          "source": {
+            "type": "internal",
+            "label": "Built-In"
+          },
+          "invocationMessage": {
+            "value": "Read [](file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/Sidebar.jsx)",
+            "isTrusted": false,
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false
+          },
+          "pastTenseMessage": {
+            "value": "Read [](file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/Sidebar.jsx)",
+            "isTrusted": false,
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false
+          },
+          "isConfirmed": {
+            "type": 1
+          },
+          "isComplete": true,
+          "summary": {
+            "kind": "read",
+            "resources": [
+              {
+                "uri": {
+                  "$mid": 1,
+                  "path": "/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/Sidebar.jsx",
+                  "scheme": "file"
+                }
+              }
+            ]
+          },
+          "resultDetails": {
+            "input": "{\n  \"path\": \"C:\\\\Users\\\\Hp\\\\OneDrive\\\\Desktop\\\\FileSure_Project\\\\frontend\\\\src\\\\components\\\\Sidebar.jsx\"\n}",
+            "inputLanguage": "json",
+            "output": [
+              {
+                "type": "embed",
+                "value": "\ndiff --git a/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/Sidebar.jsx b/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/Sidebar.jsx\nindex 0000000..0000000 100644\n--- a/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/Sidebar.jsx\n+++ b/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/Sidebar.jsx\n@@ -1,33 +1,33 @@\n import { STATUSES } from \"../utils.js\";\n import CapitalSlider from \"./CapitalSlider.jsx\";\n import CheckboxGroup from \"./CheckboxGroup.jsx\";\n import StateSelect from \"./StateSelect.jsx\";\n \n export default function Sidebar({ filters, update, onReset }) {\n   return (\n     <aside className=\"h-fit space-y-6 rounded border border-slate-200 bg-white p-4\">\n       <StateSelect value={filters.state} onChange={(state) => update({ state })} />\n       <CheckboxGroup label=\"Status\" options={STATUSES} selected={filters.status}\n         onChange={(status) => update({ status })} />\n       <CapitalSlider min={filters.min_capital} max={filters.max_capital}\n         onChange={(min_capital, max_capital) => update({ min_capital, max_capital })} />\n       <fieldset className=\"space-y-2\">\n         <legend className=\"text-sm font-medium\">Date incorporated</legend>\n         <label className=\"block\">\n           <span className=\"mb-1 block text-xs text-slate-500\">From</span>\n           <input className=\"field\" type=\"date\" value={filters.incorporated_from}\n             max={filters.incorporated_to || undefined}\n             onChange={(e) => update({ incorporated_from: e.target.value })} />\n         </label>\n         <label className=\"block\">\n           <span className=\"mb-1 block text-xs text-slate-500\">To</span>\n           <input className=\"field\" type=\"date\" value={filters.incorporated_to}\n             min={filters.incorporated_from || undefined}\n             onChange={(e) => update({ incorporated_to: e.target.value })} />\n         </label>\n       </fieldset>\n       <button className=\"text-sm underline\" onClick={onReset}>Reset filters</button>\n     </aside>\n   );\n }\n \n",
+                "isText": true,
+                "mimeType": "text/plain"
+              }
+            ],
+            "isError": false
+          },
+          "isAttachedToThinking": false
+        },
+        {
+          "kind": "toolInvocationSerialized",
+          "toolCallId": "call_08e551d36c284af9a8f52aa7b443820d",
+          "toolId": "view",
+          "source": {
+            "type": "internal",
+            "label": "Built-In"
+          },
+          "invocationMessage": {
+            "value": "Read [](file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/SortSelect.jsx)",
+            "isTrusted": false,
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false
+          },
+          "pastTenseMessage": {
+            "value": "Read [](file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/SortSelect.jsx)",
+            "isTrusted": false,
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false
+          },
+          "isConfirmed": {
+            "type": 1
+          },
+          "isComplete": true,
+          "summary": {
+            "kind": "read",
+            "resources": [
+              {
+                "uri": {
+                  "$mid": 1,
+                  "path": "/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/SortSelect.jsx",
+                  "scheme": "file"
+                }
+              }
+            ]
+          },
+          "resultDetails": {
+            "input": "{\n  \"path\": \"C:\\\\Users\\\\Hp\\\\OneDrive\\\\Desktop\\\\FileSure_Project\\\\frontend\\\\src\\\\components\\\\SortSelect.jsx\"\n}",
+            "inputLanguage": "json",
+            "output": [
+              {
+                "type": "embed",
+                "value": "\ndiff --git a/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/SortSelect.jsx b/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/SortSelect.jsx\nindex 0000000..0000000 100644\n--- a/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/SortSelect.jsx\n+++ b/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/SortSelect.jsx\n@@ -1,21 +1,21 @@\n const OPTIONS = [\n   [\"relevance:asc\", \"Best match\"],\n   [\"name:asc\", \"Name A to Z\"],\n   [\"name:desc\", \"Name Z to A\"],\n   [\"capital:asc\", \"Capital, low to high\"],\n   [\"capital:desc\", \"Capital, high to low\"],\n ];\n \n export default function SortSelect({ filters, update }) {\n   return (\n     <select className=\"ml-auto rounded border border-slate-300 bg-white p-1\" aria-label=\"Sort\"\n       value={`${filters.sort_by}:${filters.order}`}\n       onChange={(e) => {\n         const [sort_by, order] = e.target.value.split(\":\");\n         update({ sort_by, order });\n       }}>\n       {OPTIONS.map(([v, label]) => <option key={v} value={v}>{label}</option>)}\n     </select>\n   );\n }\n \n",
+                "isText": true,
+                "mimeType": "text/plain"
+              }
+            ],
+            "isError": false
+          },
+          "isAttachedToThinking": false
+        },
+        {
+          "kind": "toolInvocationSerialized",
+          "toolCallId": "call_a0298df8ea59422d96ad280435bf0592",
+          "toolId": "view",
+          "source": {
+            "type": "internal",
+            "label": "Built-In"
+          },
+          "invocationMessage": {
+            "value": "Read [](file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/app/main.py)",
+            "isTrusted": false,
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false
+          },
+          "pastTenseMessage": {
+            "value": "Read [](file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/app/main.py)",
+            "isTrusted": false,
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false
+          },
+          "isConfirmed": {
+            "type": 1
+          },
+          "isComplete": true,
+          "summary": {
+            "kind": "read",
+            "resources": [
+              {
+                "uri": {
+                  "$mid": 1,
+                  "path": "/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/app/main.py",
+                  "scheme": "file"
+                }
+              }
+            ]
+          },
+          "resultDetails": {
+            "input": "{\n  \"path\": \"C:\\\\Users\\\\Hp\\\\OneDrive\\\\Desktop\\\\FileSure_Project\\\\backend\\\\app\\\\main.py\"\n}",
+            "inputLanguage": "json",
+            "output": [
+              {
+                "type": "embed",
+                "value": "\ndiff --git a/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/app/main.py b/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/app/main.py\nindex 0000000..0000000 100644\n--- a/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/app/main.py\n+++ b/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/app/main.py\n@@ -1,56 +1,56 @@\n import os\n from datetime import date\n from pathlib import Path\n from typing import Literal\n \n from fastapi import FastAPI, HTTPException, Query\n from fastapi.middleware.cors import CORSMiddleware\n \n from .data import MAX_CAPITAL, STATES, STATUSES, load\n from .search import search\n \n CSV_PATH = Path(os.getenv(\"CSV_PATH\", Path(__file__).parent.parent / \"data\" / \"companies.csv\"))\n COMPANIES = load(CSV_PATH)\n \n app = FastAPI(title=\"Company Search\")\n app.add_middleware(\n     CORSMiddleware,\n     allow_origins=os.getenv(\"ALLOWED_ORIGINS\", \"http://localhost:5173\").split(\",\"),\n     allow_methods=[\"GET\"],\n )\n \n \n @app.get(\"/health\")\n def health():\n     return {\"status\": \"ok\", \"records\": len(COMPANIES)}\n \n \n @app.get(\"/api/companies\")\n def companies(\n     name: str = Query(\"\", max_length=200),\n     company_number: str = Query(\"\", max_length=21),\n     state: str = \"\",\n     status: list[str] = Query([]),\n     min_capital: int = Query(0, ge=0, le=MAX_CAPITAL),\n     max_capital: int = Query(MAX_CAPITAL, ge=0, le=MAX_CAPITAL),\n     incorporated_from: date | None = None,\n     incorporated_to: date | None = None,\n     sort_by: Literal[\"relevance\", \"name\", \"capital\"] = \"relevance\",\n     order: Literal[\"asc\", \"desc\"] = \"asc\",\n     page: int = Query(1, ge=1),\n     limit: int = Query(20, ge=1, le=50),\n ):\n     if state and state not in STATES:\n         raise HTTPException(422, \"Unknown state\")\n     if any(s not in STATUSES for s in status):\n         raise HTTPException(422, \"Unknown status\")\n     if min_capital > max_capital:\n         raise HTTPException(422, \"Minimum capital is above maximum\")\n     if incorporated_from and incorporated_to and incorporated_from > incorporated_to:\n         raise HTTPException(422, \"Incorporation start date is after end date\")\n     return search(COMPANIES, name, company_number, state, status,\n                   min_capital, max_capital,\n                   incorporated_from.isoformat() if incorporated_from else \"\",\n                   incorporated_to.isoformat() if incorporated_to else \"\",\n                   sort_by, order, page, limit)\n \n",
+                "isText": true,
+                "mimeType": "text/plain"
+              }
+            ],
+            "isError": false
+          },
+          "isAttachedToThinking": false
+        },
+        {
+          "kind": "toolInvocationSerialized",
+          "toolCallId": "call_9a37a9c0506a47a9b920b11a03fbe499",
+          "toolId": "view",
+          "source": {
+            "type": "internal",
+            "label": "Built-In"
+          },
+          "invocationMessage": {
+            "value": "Read [](file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/app/search.py)",
+            "isTrusted": false,
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false
+          },
+          "pastTenseMessage": {
+            "value": "Read [](file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/app/search.py)",
+            "isTrusted": false,
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false
+          },
+          "isConfirmed": {
+            "type": 1
+          },
+          "isComplete": true,
+          "summary": {
+            "kind": "read",
+            "resources": [
+              {
+                "uri": {
+                  "$mid": 1,
+                  "path": "/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/app/search.py",
+                  "scheme": "file"
+                }
+              }
+            ]
+          },
+          "resultDetails": {
+            "input": "{\n  \"path\": \"C:\\\\Users\\\\Hp\\\\OneDrive\\\\Desktop\\\\FileSure_Project\\\\backend\\\\app\\\\search.py\"\n}",
+            "inputLanguage": "json",
+            "output": [
+              {
+                "type": "embed",
+                "value": "\ndiff --git a/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/app/search.py b/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/app/search.py\nindex 0000000..0000000 100644\n--- a/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/app/search.py\n+++ b/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/app/search.py\n@@ -1,78 +1,78 @@\n from rapidfuzz import fuzz\n \n from .data import normalize\n \n CUTOFF = 80  # tune with real queries\n \n \n def match_name(query: str, name: str):\n     \"\"\"Return (tier, score, label) or None. A lower tier is a better match.\"\"\"\n     if not name:\n         return None\n     q, n = query.replace(\" \", \"\"), name.replace(\" \", \"\")\n     if q == n:\n         return 0, 100, \"Exact\"\n     if n.startswith(q):\n         return 1, 100, \"Starts with\"\n     if q in n:\n         return 2, 100, \"Partial\"\n     if len(q) < 4:\n         return None\n     words = query.split()\n     per_word = sum(max(fuzz.ratio(w, x) for x in name.split()) for w in words) / len(words)\n     score = max(fuzz.ratio(q, n), fuzz.token_sort_ratio(query, name), per_word)\n     return (3, score, \"Similar\") if score >= CUTOFF else None\n \n \n def search(companies, name=\"\", number=\"\", state=\"\", statuses=(), min_capital=0,\n            max_capital=100_000_000, incorporated_from=\"\", incorporated_to=\"\",\n            sort_by=\"relevance\", order=\"asc\", page=1, limit=20):\n     query, number = normalize(name), number.strip().upper()\n     if name.strip() and not query:\n         query = name.strip().lower()  # only a suffix or symbols was typed\n     hits = []\n     for c in companies:\n         if number and number not in c[\"company_number\"]:\n             continue\n         if state and c[\"state\"] != state:\n             continue\n         if statuses and c[\"status\"] not in statuses:\n             continue\n         if incorporated_from and c[\"incorporated\"] < incorporated_from:\n             continue\n         if incorporated_to and c[\"incorporated\"] > incorporated_to:\n             continue\n         if not min_capital <= c[\"paid_up_capital_inr\"] <= max_capital:\n             continue\n         rank, reasons = (0, 0), []\n         if query:\n             found = []\n             for field, label, weight in ((\"_name\", \"current name\", 0), (\"_old\", \"previous name\", 1)):\n                 m = match_name(query, c[field])\n                 if m:\n                     found.append(((m[0] * 2 + weight, -m[1]), f\"{m[2]} {label} match\"))\n             if not found:\n                 continue\n             rank, reason = min(found)\n             reasons.append(reason)\n         if number:\n             exact = number == c[\"company_number\"]\n             reasons.append(f\"{'Exact' if exact else 'Partial'} company number match\")\n             if exact:\n                 rank = (-1, 0)\n         hits.append((rank, c, reasons))\n \n     hits.sort(key=lambda h: h[1][\"name\"].lower())\n     if sort_by == \"relevance\":\n         hits.sort(key=lambda h: h[0])\n     else:\n         key = \"paid_up_capital_inr\" if sort_by == \"capital\" else \"name\"\n         hits.sort(key=lambda h: h[1][key], reverse=order == \"desc\")\n \n     start = (page - 1) * limit\n     return {\n         \"total\": len(hits), \"page\": page, \"total_pages\": -(-len(hits) // limit),\n         \"results\": [{**{k: v for k, v in c.items() if not k.startswith(\"_\")},\n                      \"reasons\": r} for _, c, r in hits[start:start + limit]],\n     }\n \n",
+                "isText": true,
+                "mimeType": "text/plain"
+              }
+            ],
+            "isError": false
+          },
+          "isAttachedToThinking": false
+        },
+        {
+          "kind": "toolInvocationSerialized",
+          "toolCallId": "call_58ef083b0c3f42faa16ce6a5ead38324",
+          "toolId": "view",
+          "source": {
+            "type": "internal",
+            "label": "Built-In"
+          },
+          "invocationMessage": {
+            "value": "Read [](file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/App.jsx)",
+            "isTrusted": false,
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false
+          },
+          "pastTenseMessage": {
+            "value": "Read [](file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/App.jsx)",
+            "isTrusted": false,
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false
+          },
+          "isConfirmed": {
+            "type": 1
+          },
+          "isComplete": true,
+          "summary": {
+            "kind": "read",
+            "resources": [
+              {
+                "uri": {
+                  "$mid": 1,
+                  "path": "/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/App.jsx",
+                  "scheme": "file"
+                }
+              }
+            ]
+          },
+          "resultDetails": {
+            "input": "{\n  \"path\": \"C:\\\\Users\\\\Hp\\\\OneDrive\\\\Desktop\\\\FileSure_Project\\\\frontend\\\\src\\\\App.jsx\"\n}",
+            "inputLanguage": "json",
+            "output": [
+              {
+                "type": "embed",
+                "value": "\ndiff --git a/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/App.jsx b/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/App.jsx\nindex 0000000..0000000 100644\n--- a/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/App.jsx\n+++ b/C:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/App.jsx\n@@ -1,38 +1,38 @@\n import { useState } from \"react\";\n import FilterChips from \"./components/FilterChips.jsx\";\n import Navbar from \"./components/Navbar.jsx\";\n import Results from \"./components/Results.jsx\";\n import SearchBar from \"./components/SearchBar.jsx\";\n import Sidebar from \"./components/Sidebar.jsx\";\n import SortSelect from \"./components/SortSelect.jsx\";\n import useCompanySearch from \"./hooks/useCompanySearch.js\";\n \n const EMPTY = {\n   name: \"\", company_number: \"\", state: \"\", status: [],\n   min_capital: 0, max_capital: 1e8, incorporated_from: \"\", incorporated_to: \"\",\n   sort_by: \"relevance\", order: \"asc\", page: 1,\n };\n \n export default function App() {\n   const [filters, setFilters] = useState(EMPTY);\n   const search = useCompanySearch(filters);\n   const update = (change) => setFilters((f) => ({ ...f, page: 1, ...change }));\n \n   return (\n     <div id=\"home\" className=\"min-h-screen pt-3\">\n       <Navbar />\n       <SearchBar filters={filters} update={update} />\n       <div className=\"mx-auto grid max-w-6xl gap-6 p-4 md:grid-cols-[16rem_1fr]\">\n         <Sidebar filters={filters} update={update} onReset={() => setFilters(EMPTY)} />\n         <main>\n           <div className=\"mb-3 flex flex-wrap items-start justify-between gap-2\">\n             <FilterChips filters={filters} update={update} />\n             <SortSelect filters={filters} update={update} />\n           </div>\n           <Results {...search} page={filters.page} onPage={(page) => update({ page })} />\n         </main>\n       </div>\n     </div>\n   );\n }\n \n",
+                "isText": true,
+                "mimeType": "text/plain"
+              }
+            ],
+            "isError": false
+          },
+          "isAttachedToThinking": false
+        },
+        {
+          "kind": "thinking",
+          "id": "b96a12d5-d5ca-43e0-878b-cbb637ccfc57",
+          "value": "**Evaluating dropdown filter options**\n\nI need to understand how to implement a sort dropdown based on the user's request for filtering by date from newest to oldest and vice versa. It seems like they want this for sorting results, so I could add options to the existing SortSelect. The existing dropdown is already on top of the results, so it makes sense to expand on that. I should also consider adding tests for these new features. It might help to clarify the expected sort order to ensure everything functions correctly.\n\n**Constructing test cases**\n\nI'm focusing on creating a test that constructs a row with an alternative valid company number. The easiest way seems to be making rows as strings while making sure numeric fields are distinct. I'll replace certain values to check order, asserting that IDs are sorted correctly. \n\nI need to clarify that sorting can go in ascending order for oldest to newest, or descending for the opposite. I'll create a mapping key to ensure values are handled correctly and patch in these options. I'll also account for existing behavior in case of fallback scenarios.",
+          "reasoningTimingSource": "provider"
+        },
+        {
+          "kind": "toolInvocationSerialized",
+          "toolCallId": "custom_call_6a71f7874fd74407b4e58afd1dae2d35",
+          "toolId": "apply_patch",
+          "source": {
+            "type": "internal",
+            "label": "Built-In"
+          },
+          "invocationMessage": {
+            "value": "Edit [](file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/app/main.py), [](file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/app/search.py), [](file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/SortSelect.jsx), [](file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/tests/test_search.py)",
+            "isTrusted": false,
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false
+          },
+          "pastTenseMessage": {
+            "value": "Edit [](file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/app/main.py), [](file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/app/search.py), [](file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/SortSelect.jsx), [](file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/tests/test_search.py)",
+            "isTrusted": false,
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false
+          },
+          "isConfirmed": {
+            "type": 1
+          },
+          "isComplete": true,
+          "presentation": "hidden",
+          "summary": {
+            "kind": "edit",
+            "resources": [
+              {
+                "uri": {
+                  "$mid": 1,
+                  "external": "file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/app/main.py",
+                  "path": "/c:/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/app/main.py",
+                  "scheme": "file"
+                }
+              },
+              {
+                "uri": {
+                  "$mid": 1,
+                  "external": "file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/app/search.py",
+                  "path": "/c:/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/app/search.py",
+                  "scheme": "file"
+                }
+              },
+              {
+                "uri": {
+                  "$mid": 1,
+                  "external": "file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/SortSelect.jsx",
+                  "path": "/c:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/SortSelect.jsx",
+                  "scheme": "file"
+                }
+              },
+              {
+                "uri": {
+                  "$mid": 1,
+                  "external": "file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/tests/test_search.py",
+                  "path": "/c:/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/tests/test_search.py",
+                  "scheme": "file"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "kind": "externalEdit",
+          "uri": {
+            "$mid": 1,
+            "fsPath": "c:\\Users\\Hp\\OneDrive\\Desktop\\FileSure_Project\\backend\\app\\main.py",
+            "_sep": 1,
+            "external": "file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/app/main.py",
+            "path": "/c:/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/app/main.py",
+            "scheme": "file"
+          },
+          "editKind": "edit",
+          "beforeContentUri": {
+            "$mid": 1,
+            "path": "/c:/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/app/main.py",
+            "scheme": "vscode-agent-host",
+            "authority": "local",
+            "query": "_ah=eyJzY2hlbWUiOiJzZXNzaW9uLWRiIiwicXVlcnkiOiJ7XCJzZXNzaW9uVXJpXCI6XCJhaHAtc2Vzc2lvbjovZTUwM2Q4NzMtMTc4Yi00MTUzLWJkOWItMDgzMDQ3NGFjMWIyXCIsXCJ0b29sQ2FsbElkXCI6XCJjdXN0b21fY2FsbF82YTcxZjc4NzRmZDc0NDA3YjRlNThhZmQxZGFlMmQzNVwiLFwiZmlsZVBhdGhcIjpcImM6XFxcXFVzZXJzXFxcXEhwXFxcXE9uZURyaXZlXFxcXERlc2t0b3BcXFxcRmlsZVN1cmVfUHJvamVjdFxcXFxiYWNrZW5kXFxcXGFwcFxcXFxtYWluLnB5XCIsXCJwYXJ0XCI6XCJiZWZvcmVcIn0iLCJjb250ZW50UmVmIjp0cnVlLCJmaWxlVXJpIjoiZmlsZTovLy9jJTNBL1VzZXJzL0hwL09uZURyaXZlL0Rlc2t0b3AvRmlsZVN1cmVfUHJvamVjdC9iYWNrZW5kL2FwcC9tYWluLnB5In0"
+          },
+          "afterContentUri": {
+            "$mid": 1,
+            "path": "/c:/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/app/main.py",
+            "scheme": "vscode-agent-host",
+            "authority": "local",
+            "query": "_ah=eyJzY2hlbWUiOiJzZXNzaW9uLWRiIiwicXVlcnkiOiJ7XCJzZXNzaW9uVXJpXCI6XCJhaHAtc2Vzc2lvbjovZTUwM2Q4NzMtMTc4Yi00MTUzLWJkOWItMDgzMDQ3NGFjMWIyXCIsXCJ0b29sQ2FsbElkXCI6XCJjdXN0b21fY2FsbF82YTcxZjc4NzRmZDc0NDA3YjRlNThhZmQxZGFlMmQzNVwiLFwiZmlsZVBhdGhcIjpcImM6XFxcXFVzZXJzXFxcXEhwXFxcXE9uZURyaXZlXFxcXERlc2t0b3BcXFxcRmlsZVN1cmVfUHJvamVjdFxcXFxiYWNrZW5kXFxcXGFwcFxcXFxtYWluLnB5XCIsXCJwYXJ0XCI6XCJhZnRlclwifSIsImNvbnRlbnRSZWYiOnRydWUsImZpbGVVcmkiOiJmaWxlOi8vL2MlM0EvVXNlcnMvSHAvT25lRHJpdmUvRGVza3RvcC9GaWxlU3VyZV9Qcm9qZWN0L2JhY2tlbmQvYXBwL21haW4ucHkifQ"
+          },
+          "diff": {
+            "added": 1,
+            "removed": 1
+          },
+          "undoStopId": "custom_call_6a71f7874fd74407b4e58afd1dae2d35"
+        },
+        {
+          "kind": "externalEdit",
+          "uri": {
+            "$mid": 1,
+            "fsPath": "c:\\Users\\Hp\\OneDrive\\Desktop\\FileSure_Project\\backend\\app\\search.py",
+            "_sep": 1,
+            "external": "file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/app/search.py",
+            "path": "/c:/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/app/search.py",
+            "scheme": "file"
+          },
+          "editKind": "edit",
+          "beforeContentUri": {
+            "$mid": 1,
+            "path": "/c:/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/app/search.py",
+            "scheme": "vscode-agent-host",
+            "authority": "local",
+            "query": "_ah=eyJzY2hlbWUiOiJzZXNzaW9uLWRiIiwicXVlcnkiOiJ7XCJzZXNzaW9uVXJpXCI6XCJhaHAtc2Vzc2lvbjovZTUwM2Q4NzMtMTc4Yi00MTUzLWJkOWItMDgzMDQ3NGFjMWIyXCIsXCJ0b29sQ2FsbElkXCI6XCJjdXN0b21fY2FsbF82YTcxZjc4NzRmZDc0NDA3YjRlNThhZmQxZGFlMmQzNVwiLFwiZmlsZVBhdGhcIjpcImM6XFxcXFVzZXJzXFxcXEhwXFxcXE9uZURyaXZlXFxcXERlc2t0b3BcXFxcRmlsZVN1cmVfUHJvamVjdFxcXFxiYWNrZW5kXFxcXGFwcFxcXFxzZWFyY2gucHlcIixcInBhcnRcIjpcImJlZm9yZVwifSIsImNvbnRlbnRSZWYiOnRydWUsImZpbGVVcmkiOiJmaWxlOi8vL2MlM0EvVXNlcnMvSHAvT25lRHJpdmUvRGVza3RvcC9GaWxlU3VyZV9Qcm9qZWN0L2JhY2tlbmQvYXBwL3NlYXJjaC5weSJ9"
+          },
+          "afterContentUri": {
+            "$mid": 1,
+            "path": "/c:/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/app/search.py",
+            "scheme": "vscode-agent-host",
+            "authority": "local",
+            "query": "_ah=eyJzY2hlbWUiOiJzZXNzaW9uLWRiIiwicXVlcnkiOiJ7XCJzZXNzaW9uVXJpXCI6XCJhaHAtc2Vzc2lvbjovZTUwM2Q4NzMtMTc4Yi00MTUzLWJkOWItMDgzMDQ3NGFjMWIyXCIsXCJ0b29sQ2FsbElkXCI6XCJjdXN0b21fY2FsbF82YTcxZjc4NzRmZDc0NDA3YjRlNThhZmQxZGFlMmQzNVwiLFwiZmlsZVBhdGhcIjpcImM6XFxcXFVzZXJzXFxcXEhwXFxcXE9uZURyaXZlXFxcXERlc2t0b3BcXFxcRmlsZVN1cmVfUHJvamVjdFxcXFxiYWNrZW5kXFxcXGFwcFxcXFxzZWFyY2gucHlcIixcInBhcnRcIjpcImFmdGVyXCJ9IiwiY29udGVudFJlZiI6dHJ1ZSwiZmlsZVVyaSI6ImZpbGU6Ly8vYyUzQS9Vc2Vycy9IcC9PbmVEcml2ZS9EZXNrdG9wL0ZpbGVTdXJlX1Byb2plY3QvYmFja2VuZC9hcHAvc2VhcmNoLnB5In0"
+          },
+          "diff": {
+            "added": 3,
+            "removed": 1
+          },
+          "undoStopId": "custom_call_6a71f7874fd74407b4e58afd1dae2d35"
+        },
+        {
+          "kind": "externalEdit",
+          "uri": {
+            "$mid": 1,
+            "fsPath": "c:\\Users\\Hp\\OneDrive\\Desktop\\FileSure_Project\\frontend\\src\\components\\SortSelect.jsx",
+            "_sep": 1,
+            "external": "file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/SortSelect.jsx",
+            "path": "/c:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/SortSelect.jsx",
+            "scheme": "file"
+          },
+          "editKind": "edit",
+          "beforeContentUri": {
+            "$mid": 1,
+            "path": "/c:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/SortSelect.jsx",
+            "scheme": "vscode-agent-host",
+            "authority": "local",
+            "query": "_ah=eyJzY2hlbWUiOiJzZXNzaW9uLWRiIiwicXVlcnkiOiJ7XCJzZXNzaW9uVXJpXCI6XCJhaHAtc2Vzc2lvbjovZTUwM2Q4NzMtMTc4Yi00MTUzLWJkOWItMDgzMDQ3NGFjMWIyXCIsXCJ0b29sQ2FsbElkXCI6XCJjdXN0b21fY2FsbF82YTcxZjc4NzRmZDc0NDA3YjRlNThhZmQxZGFlMmQzNVwiLFwiZmlsZVBhdGhcIjpcImM6XFxcXFVzZXJzXFxcXEhwXFxcXE9uZURyaXZlXFxcXERlc2t0b3BcXFxcRmlsZVN1cmVfUHJvamVjdFxcXFxmcm9udGVuZFxcXFxzcmNcXFxcY29tcG9uZW50c1xcXFxTb3J0U2VsZWN0LmpzeFwiLFwicGFydFwiOlwiYmVmb3JlXCJ9IiwiY29udGVudFJlZiI6dHJ1ZSwiZmlsZVVyaSI6ImZpbGU6Ly8vYyUzQS9Vc2Vycy9IcC9PbmVEcml2ZS9EZXNrdG9wL0ZpbGVTdXJlX1Byb2plY3QvZnJvbnRlbmQvc3JjL2NvbXBvbmVudHMvU29ydFNlbGVjdC5qc3gifQ"
+          },
+          "afterContentUri": {
+            "$mid": 1,
+            "path": "/c:/Users/Hp/OneDrive/Desktop/FileSure_Project/frontend/src/components/SortSelect.jsx",
+            "scheme": "vscode-agent-host",
+            "authority": "local",
+            "query": "_ah=eyJzY2hlbWUiOiJzZXNzaW9uLWRiIiwicXVlcnkiOiJ7XCJzZXNzaW9uVXJpXCI6XCJhaHAtc2Vzc2lvbjovZTUwM2Q4NzMtMTc4Yi00MTUzLWJkOWItMDgzMDQ3NGFjMWIyXCIsXCJ0b29sQ2FsbElkXCI6XCJjdXN0b21fY2FsbF82YTcxZjc4NzRmZDc0NDA3YjRlNThhZmQxZGFlMmQzNVwiLFwiZmlsZVBhdGhcIjpcImM6XFxcXFVzZXJzXFxcXEhwXFxcXE9uZURyaXZlXFxcXERlc2t0b3BcXFxcRmlsZVN1cmVfUHJvamVjdFxcXFxmcm9udGVuZFxcXFxzcmNcXFxcY29tcG9uZW50c1xcXFxTb3J0U2VsZWN0LmpzeFwiLFwicGFydFwiOlwiYWZ0ZXJcIn0iLCJjb250ZW50UmVmIjp0cnVlLCJmaWxlVXJpIjoiZmlsZTovLy9jJTNBL1VzZXJzL0hwL09uZURyaXZlL0Rlc2t0b3AvRmlsZVN1cmVfUHJvamVjdC9mcm9udGVuZC9zcmMvY29tcG9uZW50cy9Tb3J0U2VsZWN0LmpzeCJ9"
+          },
+          "diff": {
+            "added": 2,
+            "removed": 0
+          },
+          "undoStopId": "custom_call_6a71f7874fd74407b4e58afd1dae2d35"
+        },
+        {
+          "kind": "externalEdit",
+          "uri": {
+            "$mid": 1,
+            "fsPath": "c:\\Users\\Hp\\OneDrive\\Desktop\\FileSure_Project\\backend\\tests\\test_search.py",
+            "_sep": 1,
+            "external": "file:///c%3A/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/tests/test_search.py",
+            "path": "/c:/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/tests/test_search.py",
+            "scheme": "file"
+          },
+          "editKind": "edit",
+          "beforeContentUri": {
+            "$mid": 1,
+            "path": "/c:/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/tests/test_search.py",
+            "scheme": "vscode-agent-host",
+            "authority": "local",
+            "query": "_ah=eyJzY2hlbWUiOiJzZXNzaW9uLWRiIiwicXVlcnkiOiJ7XCJzZXNzaW9uVXJpXCI6XCJhaHAtc2Vzc2lvbjovZTUwM2Q4NzMtMTc4Yi00MTUzLWJkOWItMDgzMDQ3NGFjMWIyXCIsXCJ0b29sQ2FsbElkXCI6XCJjdXN0b21fY2FsbF82YTcxZjc4NzRmZDc0NDA3YjRlNThhZmQxZGFlMmQzNVwiLFwiZmlsZVBhdGhcIjpcImM6XFxcXFVzZXJzXFxcXEhwXFxcXE9uZURyaXZlXFxcXERlc2t0b3BcXFxcRmlsZVN1cmVfUHJvamVjdFxcXFxiYWNrZW5kXFxcXHRlc3RzXFxcXHRlc3Rfc2VhcmNoLnB5XCIsXCJwYXJ0XCI6XCJiZWZvcmVcIn0iLCJjb250ZW50UmVmIjp0cnVlLCJmaWxlVXJpIjoiZmlsZTovLy9jJTNBL1VzZXJzL0hwL09uZURyaXZlL0Rlc2t0b3AvRmlsZVN1cmVfUHJvamVjdC9iYWNrZW5kL3Rlc3RzL3Rlc3Rfc2VhcmNoLnB5In0"
+          },
+          "afterContentUri": {
+            "$mid": 1,
+            "path": "/c:/Users/Hp/OneDrive/Desktop/FileSure_Project/backend/tests/test_search.py",
+            "scheme": "vscode-agent-host",
+            "authority": "local",
+            "query": "_ah=eyJzY2hlbWUiOiJzZXNzaW9uLWRiIiwicXVlcnkiOiJ7XCJzZXNzaW9uVXJpXCI6XCJhaHAtc2Vzc2lvbjovZTUwM2Q4NzMtMTc4Yi00MTUzLWJkOWItMDgzMDQ3NGFjMWIyXCIsXCJ0b29sQ2FsbElkXCI6XCJjdXN0b21fY2FsbF82YTcxZjc4NzRmZDc0NDA3YjRlNThhZmQxZGFlMmQzNVwiLFwiZmlsZVBhdGhcIjpcImM6XFxcXFVzZXJzXFxcXEhwXFxcXE9uZURyaXZlXFxcXERlc2t0b3BcXFxcRmlsZVN1cmVfUHJvamVjdFxcXFxiYWNrZW5kXFxcXHRlc3RzXFxcXHRlc3Rfc2VhcmNoLnB5XCIsXCJwYXJ0XCI6XCJhZnRlclwifSIsImNvbnRlbnRSZWYiOnRydWUsImZpbGVVcmkiOiJmaWxlOi8vL2MlM0EvVXNlcnMvSHAvT25lRHJpdmUvRGVza3RvcC9GaWxlU3VyZV9Qcm9qZWN0L2JhY2tlbmQvdGVzdHMvdGVzdF9zZWFyY2gucHkifQ"
+          },
+          "diff": {
+            "added": 12,
+            "removed": 0
+          },
+          "undoStopId": "custom_call_6a71f7874fd74407b4e58afd1dae2d35"
+        },
+        {
+          "kind": "thinking",
+          "id": "92408eec-78ca-49f2-84ea-6c5ac4e28e5c",
+          "value": "**Running tests for company numbers**\n\nI’m working on testing a company number that’s unique and tied to a specific year. The regex is showing as valid for something like U63241UP2010PTC. Still, the row builder I have seems to use the same name, which seems fine. Now I really need to proceed with running tests and building to ensure everything works. There’s a lot here to manage, but I’m feeling ready to tackle it!",
+          "reasoningTimingSource": "provider",
+          "generatedTitle": "Running tests for company numbers"
+        },
+        {
+          "value": "The existing results sort dropdown now includes both incorporation-date directions, and the API supports sorting by that date. I’m running the focused backend tests and frontend build to verify it.",
+          "isTrusted": false,
+          "supportThemeIcons": false,
+          "supportHtml": false,
+          "supportAlertSyntax": false
+        },
+        {
+          "kind": "toolInvocationSerialized",
+          "toolCallId": "call_0df91ee997ff4086bb4a85341c638e66",
+          "toolId": "powershell",
+          "source": {
+            "type": "internal",
+            "label": "Built-In"
+          },
+          "invocationMessage": {
+            "value": "Running `git diff --check`",
+            "isTrusted": false,
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false
+          },
+          "isConfirmed": {
+            "type": 1
+          },
+          "isComplete": true,
+          "summary": {
+            "kind": "command"
+          },
+          "toolSpecificData": {
+            "kind": "terminal",
+            "commandLine": {
+              "original": "git diff --check"
+            },
+            "editable": false,
+            "intention": "Check diff formatting",
+            "language": "powershell",
+            "terminalCommandOutput": {
+              "text": "warning: in the working copy of 'backend/app/data.py', LF will be replaced by CRLF the next time Git touches it\r\nwarning: in the working copy of 'backend/app/main.py', LF will be replaced by CRLF the next time Git touches it\r\nwarning: in the working copy of 'backend/app/search.py', LF will be replaced by CRLF the next time Git touches it\r\nwarning: in the working copy of 'backend/tests/test_search.py', LF will be replaced by CRLF the next time Git touches it\r\nwarning: in the working copy of 'frontend/src/components/FilterChips.jsx', LF will be replaced by CRLF the next time Git touches it\r\nwarning: in the working copy of 'frontend/src/components/Sidebar.jsx', LF will be replaced by CRLF the next time Git touches it\r\nwarning: in the working copy of 'frontend/src/components/SortSelect.jsx', LF will be replaced by CRLF the next time Git touches it\r\n"
+            },
+            "terminalCommandState": {
+              "exitCode": 0
+            }
+          },
+          "isAttachedToThinking": false
+        },
+        {
+          "kind": "toolInvocationSerialized",
+          "toolCallId": "call_15ec9feb91a44e82ace78539590bc5a6",
+          "toolId": "powershell",
+          "source": {
+            "type": "internal",
+            "label": "Built-In"
+          },
+          "invocationMessage": {
+            "value": "Running `backend\\.venv\\Scripts\\python.exe -m pytest backend\\tests`",
+            "isTrusted": false,
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false
+          },
+          "isConfirmed": {
+            "type": 1
+          },
+          "isComplete": true,
+          "summary": {
+            "kind": "command"
+          },
+          "toolSpecificData": {
+            "kind": "terminal",
+            "commandLine": {
+              "original": "backend\\.venv\\Scripts\\python.exe -m pytest backend\\tests"
+            },
+            "editable": false,
+            "intention": "Run backend search tests",
+            "language": "powershell",
+            "terminalCommandOutput": {
+              "text": "============================= test session starts =============================\r\nplatform win32 -- Python 3.13.5, pytest-9.2.0, pluggy-1.7.0\r\nrootdir: C:\\Users\\Hp\\OneDrive\\Desktop\\FileSure_Project\\backend\r\nconfigfile: pytest.ini\r\nplugins: anyio-4.16.0\r\ncollected 12 items\r\n\r\nbackend\\tests\\test_search.py ............                                [100%]\r\n\r\n============================= 12 passed in 0.31s ==============================\r\n"
+            },
+            "terminalCommandState": {
+              "exitCode": 0
+            }
+          },
+          "isAttachedToThinking": false
+        },
+        {
+          "kind": "toolInvocationSerialized",
+          "toolCallId": "call_f66d14fe24ef425da53810f212809283",
+          "toolId": "powershell",
+          "source": {
+            "type": "internal",
+            "label": "Built-In"
+          },
+          "invocationMessage": {
+            "value": "Running `Set-Location frontend; npm run build`",
+            "isTrusted": false,
+            "supportThemeIcons": false,
+            "supportHtml": false,
+            "supportAlertSyntax": false
+          },
+          "isConfirmed": {
+            "type": 1
+          },
+          "isComplete": true,
+          "summary": {
+            "kind": "command"
+          },
+          "toolSpecificData": {
+            "kind": "terminal",
+            "commandLine": {
+              "original": "Set-Location frontend; npm run build"
+            },
+            "editable": false,
+            "intention": "Build frontend application",
+            "language": "powershell",
+            "terminalCommandOutput": {
+              "text": "> build\r\n> vite build\r\n\r\nvite v6.4.6 building for production...\r\ntransforming...\r\n✓ 42 modules transformed.\r\nrendering chunks...\r\ncomputing gzip size...\r\ndist/index.html                   0.40 kB │ gzip:  0.27 kB\r\ndist/assets/index-D5MYKFQi.css   25.28 kB │ gzip:  6.33 kB\r\ndist/assets/index-BzxPIHf9.js   154.75 kB │ gzip: 50.14 kB\r\n✓ built in 1.54s\r\n"
+            },
+            "terminalCommandState": {
+              "exitCode": 0
+            }
+          },
+          "isAttachedToThinking": false
+        },
+        {
+          "kind": "thinking",
+          "id": "37fc5e15-9de2-44e4-98a7-02bcabb3a497",
+          "value": "**Clarifying final details**\n\nI need to mention that I've added a dropdown. I'll also include link references to relevant existing files, using absolute links with slashes. It seems like there’s no need to have complete targets since those files are already accounted for. Also, I must remember to include validation in this context to ensure everything functions as expected. I want to make sure it all flows smoothly and makes sense for the user!",
+          "reasoningTimingSource": "provider",
+          "generatedTitle": "Clarifying final details"
+        },
+        {
+          "value": "Added **Date incorporated, newest to oldest** and **Date incorporated, oldest to newest** to the results sort dropdown. Backend sorting supports both directions.\n\nVerified: all 12 backend tests passed and the frontend build succeeded.",
+          "isTrusted": false,
+          "supportThemeIcons": false,
+          "supportHtml": false,
+          "supportAlertSyntax": false
+        }
+      ],
+      "agent": {
+        "id": "agent-host-copilotcli",
+        "name": "agent-host-copilotcli",
+        "fullName": "Copilot",
+        "description": "Copilot SDK agent running in the local agent host process",
+        "extensionId": {
+          "value": "vscode.agent-host",
+          "_lower": "vscode.agent-host"
+        },
+        "extensionPublisherId": "vscode",
+        "extensionDisplayName": "Agent Host",
+        "isDefault": false,
+        "isDynamic": true,
+        "isCore": true,
+        "metadata": {
+          "themeIcon": {
+            "id": "copilot"
+          }
+        },
+        "slashCommands": [],
+        "locations": [
+          "panel"
+        ],
+        "modes": [
+          "agent",
+          "ask"
+        ],
+        "disambiguation": []
+      },
+      "timestamp": 1798221751728,
+      "modelId": "agent-host-copilotcli:auto",
+      "responseId": "response_8bc26c1a-c04a-477f-a601-891c7d728722",
+      "result": {
+        "details": "Copilot Fusion (gpt-6-luna) • 0.4 credits"
+      },
+      "responseMarkdownInfo": [],
+      "modelState": {
+        "value": 1,
+        "completedAt": 1798221790777
+      },
+      "contentReferences": [],
+      "codeCitations": [],
+      "responseTimestamp": 1798221751728,
+      "timeSpentWaiting": 0,
+      "promptTokens": 55530,
+      "completionTokens": 1604,
+      "lastCallCompletionTokens": 81,
+      "latestModelCall": {
+        "duration": 2534,
+        "outputTokens": 81
+      },
+      "copilotCredits": 0.354837,
+      "modelTotals": [
+        {
+          "model": "gpt-6-luna",
+          "inputTokens": 215189,
+          "cachedTokens": 210017,
+          "outputTokens": 1604
+        }
+      ],
+      "sessionCopilotCredits": 1.551251,
+      "sessionCopilotCreditsStatus": "complete",
+      "elapsedMs": 39049
+    }
+  ]
+}
