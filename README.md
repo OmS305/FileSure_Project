@@ -34,3 +34,9 @@ FileSure Discover has two connected parts:
 - A **search service** that checks the company data and returns the matches.
 
 The website and search service work together to provide fast, filtered, and easy-to-read results.
+
+
+## Run locally
+    cd backend && pip install -r requirements-dev.txt && pytest
+    uvicorn app.main:app --reload
+    cd frontend && npm install && npm run dev
