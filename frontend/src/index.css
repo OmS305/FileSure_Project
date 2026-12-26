@@ -458,3 +458,19 @@ nav[aria-label="Pages"] > span { color: var(--secondary-text); font-size: 0.875r
   * { transition: none !important; }
   body::before { animation: none; }
 }
+main { min-width: 0; }
+main ul > li.mb-3 > button > span:first-child {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 480px) {
+  header > nav { padding: 0.65rem 1rem; }
+  .brand { font-size: 0.95rem; }
+}
+
+@media (pointer: coarse) {
+  aside fieldset label { min-height: 44px; }
+  .range::-webkit-slider-thumb { width: 26px; height: 26px; }
+  .range::-moz-range-thumb { width: 24px; height: 24px; }
+}
